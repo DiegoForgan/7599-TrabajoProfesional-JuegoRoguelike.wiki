@@ -15,7 +15,7 @@
 * Highscores y persistencia
 * Controles
 ### Modo Desarrollador
-## Diseño Técnico
+## [Diseño Técnico][technicaldesign]
 ### Interfaz de Usuario
 ### Generación Procedural de Contenido (PCG)
 * Simple Random Walk
@@ -37,3 +37,4 @@
 [#]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
 [gamedesign]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-del-Juego
 [historia]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-de-Juego:-Historia
+[technicaldesign]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico
