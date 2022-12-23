@@ -1,7 +1,7 @@
 # Home
 ## Diseño de Juego
 ### Historia
-#### Escenario
+* Escenario
 * Objetivo
 * Personaje
 ### Estructura de Niveles
