@@ -1,4 +1,4 @@
-# Home
+# [Home][#]
 ## Diseño de Juego
 ### Historia
 * Escenario
@@ -34,5 +34,5 @@
 * DungeonGenerator
 ### Integración con FIUBA CloudSync
 
-
+[#]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
 
