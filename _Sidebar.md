@@ -1,5 +1,5 @@
 # [Home][#]
-## [Administración][adm]
+## [Diseño de Juego]
 ### [Instalación][adm-in]
 * [Requisitos previos][adm-in-rp]
 * [Deploy local][adm-in-dl]
