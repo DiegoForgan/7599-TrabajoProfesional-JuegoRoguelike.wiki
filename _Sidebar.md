@@ -1,6 +1,6 @@
 # [Home][#]
 ## [Diseño de Juego][gamedesign]
-### Historia
+### [Historia][historia]
 * Escenario
 * Objetivo
 * Personaje
@@ -36,3 +36,4 @@
 
 [#]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
 [gamedesign]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-del-Juego
+[historia]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Historia
