@@ -1,43 +1,38 @@
-# [Home][#]
-## [Diseño de Juego]
-### [Instalación][adm-in]
-* [Requisitos previos][adm-in-rp]
-* [Deploy local][adm-in-dl]
-* [Uso de setuptools][adm-in-st]
-### [Configuración][conf]
-* [Configuraciones propias de Compose][adm-conf-cp]
-* [Variables de entorno][adm-conf-ve]
-* [Configuración de Gunicorn][adm-conf-cg]
-* [Condiciones de inicialización][adm-conf-in]
-### Ejecución
-* [Ejecución local][adm-ej-el]
-## [Arquitectura][arq]
-### [Consideraciones generales][arq-cg]
-* [Configuración][arq-cg-cfg]
-* [Continuous integration][arq-cg-ci]
-* [Ambiente de desarrollo][arq-cg-dev]
-### [Servidor Flask][arq-svr]
-* [Testing][arq-svr-tst]
-* [Code coverage][arq-svr-cvg]
-* [Estructura del proyecto][arq-svr-str]
-### Bases de datos
-* [Estructura][arq-bd-str]
-## [Diseño][dsg]
-### [Servidor Flask][dsg-svr]
-* [API][dsg-svr-api]
-* [Usuarios][dsg-svr-usr]
-* [Administradores][dsg-svr-adm]
-* [Sesiones][dsg-svr-ses]
-* [Sign In with Google][dsg-svr-ggl]
-* [Password Recovery][dsg-svr-pwd]
-* [Scheduled Tasks][dsg-svr-tsk]
-* [Log de aplicación][dsg-svr-log]
-* [Log de eventos][dsg-svr-log2]
-* [Estadísticas][dsg-svr-sta]
-### Bases de datos
-* [Collections][dsg-db-ccl]
-* [Tipos de documentos][dsg-db-doc]
-### Especificación OpenAPI 3.0
-* [Acceso a especificación][open-api]
-* [Swagger-UI][swagger-ui]
+# Home
+## Diseño de Juego
+### Historia
+#### Escenario
+* Objetivo
+* Personaje
+### Estructura de Niveles
+#### Diseño General
+* Nivel Tutorial
+* Objetivo de cada nivel
+* Bosses
+### Mecánicas
+* Enemigos
+* Desarrollo de las partidas
+* Highscores y persistencia
+* Controles
+### Modo Desarrollador
+## Diseño Técnico
+### Interfaz de Usuario
+### Generación Procedural de Contenido (PCG)
+* Simple Random Walk
+* Binary Space Partitioning (BSP)
+* Corridor First
+* Room First
+* Placement de elementos
+### Dificultad Adaptativa (DDA)
+### Assets
+* Gráficos
+* Sound Effects
+* Música
+### Clases
+* AudioManager
+* GameManager
+* DungeonGenerator
+### Integración con FIUBA CloudSync
+
+
 
