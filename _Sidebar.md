@@ -17,13 +17,13 @@
 ### Modo Desarrollador
 ## [Diseño Técnico][technicaldesign]
 ### Interfaz de Usuario
-### Generación Procedural de Contenido (PCG)
+### [Generación Procedural de Contenido (PCG)][pcg]
 * Simple Random Walk
 * Binary Space Partitioning (BSP)
 * Corridor First
 * Room First
 * Placement de elementos
-### Dificultad Adaptativa (DDA)
+### [Dificultad Adaptativa (DDA)][dda]
 ### Assets
 * Gráficos
 * Sound Effects
@@ -38,3 +38,5 @@
 [gamedesign]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-del-Juego
 [historia]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-de-Juego:-Historia
 [technicaldesign]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico
+[dda]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Dificultad-Adaptativa-(DDA)
+[pcg]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Generaci%C3%B3n-Procedural-de-Contenido-(PCG)
