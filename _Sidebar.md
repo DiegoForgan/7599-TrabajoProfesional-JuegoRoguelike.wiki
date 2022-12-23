@@ -36,4 +36,4 @@
 
 [#]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
 [gamedesign]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-del-Juego
-[historia]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Historia
+[historia]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-de-Juego:-Historia
