@@ -1,5 +1,5 @@
 # [Home][#]
-## [Diseño de Juego][dsg]
+## [Diseño Juego][dsg]
 ### [Historia][dsg-his]
 * [Escenario][dsg-his-sce]
 * [Objetivo][dsg-his-obj]
