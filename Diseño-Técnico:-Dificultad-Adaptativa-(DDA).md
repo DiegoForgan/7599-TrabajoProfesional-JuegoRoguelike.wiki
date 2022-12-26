@@ -1,1 +1,0 @@
-Todo sobre la dificultad adaptativa
