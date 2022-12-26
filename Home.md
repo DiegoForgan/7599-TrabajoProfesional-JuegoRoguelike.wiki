@@ -4,4 +4,4 @@ El objetivo de este documento es presentar una guía que detalle los aspectos m�
 
 * La sección **Diseño Juego** tiene como objetivo proveer una visión global de los aspectos funcionales de la aplicación, como ser la historia, reglas y controles del juego. 
 
-* La sección **Diseño técnico** documenta el diseño del juego desde el punto de vista del desarrollo, centrándose principalmente en las estrategias de generación de contenido y dificultad adaptativa utilizadas.
+* La sección **Diseño Técnico** documenta el diseño del juego desde el punto de vista del desarrollo, centrándose principalmente en las estrategias de generación de contenido y dificultad adaptativa utilizadas.
