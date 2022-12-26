@@ -1,1 +1,0 @@
-Seccion de Diseño del juego
