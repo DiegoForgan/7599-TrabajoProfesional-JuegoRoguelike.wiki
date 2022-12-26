@@ -5,7 +5,7 @@
 * Objetivo
 * Personaje
 ### [Estructura de Niveles][levelstructure]
-#### Diseño General
+* Diseño General
 * Nivel Tutorial
 * Objetivo de cada nivel
 * Bosses
