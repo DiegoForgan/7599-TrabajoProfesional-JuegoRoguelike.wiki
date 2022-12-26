@@ -14,7 +14,7 @@
 * [Desarrollo de las partidas][dsg-mec-par]
 * [Highscores y persistencia][dsg-mec-svg]
 * [Controles][dsg-mec-ctr]
-### [Modo Desarrollador][dsg-his-dev]
+### [Modo Desarrollador][dsg-dev]
 ## [Diseño Técnico][dst]
 ### [Interfaz de Usuario][dst-uii]
 ### [Generación Procedural de Contenido (PCG)][dst-pcg]
@@ -40,17 +40,17 @@
 [dsg-his-sce]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Historia-(escenario)
 [dsg-his-obj]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Historia-(objetivo)
 [dsg-his-ply]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Historia-(personaje)
-[dsg-lvl]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
-[dsg-his-gen]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
-[dsg-his-tut]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
-[dsg-his-obj]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
-[dsg-his-bos]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
-[dsg-mec]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
-[dsg-mec-ene]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
-[dsg-mec-par]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
-[dsg-mec-svg]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
-[dsg-mec-ctr]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
-[dsg-his-dev]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
+[dsg-lvl]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Estructura-de-Niveles
+[dsg-his-gen]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Estructura-de-Niveles-(dise%C3%B1o-general)
+[dsg-his-tut]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Estructura-de-Niveles-(nivel-tutorial)
+[dsg-his-obj]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Estructura-de-Niveles-(objetivo-de-cada-nivel)
+[dsg-his-bos]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Estructura-de-Niveles-(bosses)
+[dsg-mec]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Mec%C3%A1nicas
+[dsg-mec-ene]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Mec%C3%A1nicas-(enemigos)
+[dsg-mec-par]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Mec%C3%A1nicas-(desarrollo-de-las-partidas)
+[dsg-mec-svg]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Mec%C3%A1nicas-(highscores-y-persistencia)
+[dsg-mec-ctr]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Mec%C3%A1nicas-(controles)
+[dsg-dev]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Modo-Desarrollador
 [dst]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
 [dst-uii]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
 [dst-pcg]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
