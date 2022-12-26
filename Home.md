@@ -1,4 +1,4 @@
-# Escape from NODNOL: A *roguelike* adventure
+# Escape from NODNOL: A roguelike adventure
 
 El objetivo de este documento es presentar una guía que detalle los aspectos más importantes del juego RPG-PCG Escape from NODNOL: A *roguelike* adventure.
 
