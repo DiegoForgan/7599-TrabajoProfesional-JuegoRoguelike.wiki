@@ -35,9 +35,9 @@
 ### [Integración con FIUBA CloudSync][dst-clu]
 
 [#]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
-[dsg]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
-[dsg-his]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
-[dsg-his-sce]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
+[dsg]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego
+[dsg-his]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Historia
+[dsg-his-sce]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Historia-(escenario)
 [dsg-his-obj]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
 [dsg-his-ply]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
 [dsg-lvl]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
