@@ -35,3 +35,37 @@
 ### [Integración con FIUBA CloudSync][dst-clu]
 
 [#]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
+[dsg]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
+[dsg-his]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
+[dsg-his-sce]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
+[dsg-his-obj]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
+[dsg-his-ply]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
+[dsg-lvl]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
+[dsg-his-gen]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
+[dsg-his-tut]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
+[dsg-his-obj]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
+[dsg-his-bos]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
+[dsg-mec]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
+[dsg-mec-ene]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
+[dsg-mec-par]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
+[dsg-mec-svg]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
+[dsg-mec-ctr]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
+[dsg-his-dev]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
+[dst]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
+[dst-uii]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
+[dst-pcg]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
+[dst-pcg-srw]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
+[dst-pcg-bsp]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
+[dst-pcg-cof]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
+[dst-pcg-rmf]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
+[dst-pcg-ele]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
+[dst-dda]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
+[dst-ast]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
+[dst-pcg-gfx]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
+[dst-pcg-sfx]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
+[dst-pcg-mus]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
+[dst-cla]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
+[dst-pcg-aum]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
+[dst-pcg-gam]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
+[dst-pcg-dge]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
+[dst-clu]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
