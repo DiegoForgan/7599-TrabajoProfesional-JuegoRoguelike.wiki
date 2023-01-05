@@ -3,7 +3,7 @@
 ### [Historia][dsg-his]
 * [Escenario][dsg-his-sce]
 * [Objetivo][dsg-his-obj]
-* [Personaje][dsg-his-ply]
+* [Personajes][dsg-his-ply]
 ### [Estructura de Niveles][dsg-lvl]
 * [Diseño General][dsg-his-gen]
 * [Nivel Tutorial][dsg-his-tut]
@@ -38,7 +38,7 @@
 [dsg-his]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Historia
 [dsg-his-sce]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Historia-(escenario)
 [dsg-his-obj]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Historia-(objetivo)
-[dsg-his-ply]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Historia-(personaje)
+[dsg-his-ply]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Historia-(personajes)
 [dsg-lvl]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Estructura-de-Niveles
 [dsg-his-gen]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Estructura-de-Niveles-(dise%C3%B1o-general)
 [dsg-his-tut]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Estructura-de-Niveles-(nivel-tutorial)
