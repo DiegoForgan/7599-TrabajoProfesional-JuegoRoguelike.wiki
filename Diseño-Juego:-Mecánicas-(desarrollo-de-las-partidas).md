@@ -1,1 +1,7 @@
-X
+
+
+Para poder calibrar la experiencia al nivel de juego del jugador, se implementará un sistema de dificultad adaptativo. Este sistema busca encontrar el punto óptimo de desafío para el jugador sin llegar a que se frustre (por lo difícil) ni se aburra (por lo fácil).
+
+Al implementarlo se van a designar 10 niveles de dificultad siendo el valor 10 el que represente la mayor dificultad posible. En particular, este valor va a afectar la cantidad de ítems de curación y de recarga de maná dispersos por los distintos calabozos como así también las estadísticas propias de cada enemigo dentro del juego haciéndolos más débiles o más fuertes.
+
+Al perder el juego, el juego ajustará la dificultad bajando el nivel en 1 punto. Al terminar la aventura, el juego comenzará nuevamente desde el primer nivel, pero con dificultad aumentada en 1 punto. El objetivo final será finalizar el juego en el máximo nivel de dificultad (10).
