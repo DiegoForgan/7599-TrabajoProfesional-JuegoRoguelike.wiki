@@ -9,7 +9,7 @@
 * [Nivel Tutorial][dsg-his-tut]
 * [Objetivo de cada nivel][dsg-his-obj2]
 * [Bosses][dsg-his-bos]
-### [Mecánicas][dsg-mec]
+### Mecánicas
 * [Enemigos][dsg-mec-ene]
 * [Desarrollo de las partidas][dsg-mec-par]
 * [Highscores y persistencia][dsg-mec-svg]
@@ -43,7 +43,6 @@
 [dsg-his-tut]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Estructura-de-Niveles-(nivel-tutorial)
 [dsg-his-obj2]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Estructura-de-Niveles-(objetivo-de-cada-nivel)
 [dsg-his-bos]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Estructura-de-Niveles-(bosses)
-[dsg-mec]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Mec%C3%A1nicas
 [dsg-mec-ene]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Mec%C3%A1nicas-(enemigos)
 [dsg-mec-par]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Mec%C3%A1nicas-(desarrollo-de-las-partidas)
 [dsg-mec-svg]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Mec%C3%A1nicas-(highscores-y-persistencia)
