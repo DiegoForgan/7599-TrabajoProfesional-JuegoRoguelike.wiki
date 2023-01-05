@@ -1,1 +1,1 @@
-X
+_El objetivo del juego será atravesar los 10 niveles de los que está compuesto el juego con el mayor nivel de dificultad, obteniendo el mayor puntaje en el menor tiempo posible._
