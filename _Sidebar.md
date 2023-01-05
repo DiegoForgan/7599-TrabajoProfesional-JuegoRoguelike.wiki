@@ -1,6 +1,6 @@
 # [Home][#]
 ## Diseño Juego
-### [Historia][dsg-his]
+### Historia
 * [Escenario][dsg-his-sce]
 * [Objetivo][dsg-his-obj]
 * [Personajes][dsg-his-ply]
@@ -35,7 +35,6 @@
 ### [Integración con FIUBA CloudSync][dst-clu]
 
 [#]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
-[dsg-his]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Historia
 [dsg-his-sce]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Historia-(escenario)
 [dsg-his-obj]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Historia-(objetivo)
 [dsg-his-ply]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Historia-(personajes)
