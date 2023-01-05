@@ -1,1 +1,7 @@
-X
+La historia se desarrolla en un mundo de fantasía, en la época medieval. **Leunam** es un Caballero noble y bondadoso, que se dedica a recorrer el mundo haciendo el bien. Durante una de sus travesías, se adentra en el reino de **Nodnol**, donde es inmediatamente admirado por la población, a raíz de sus acciones y sus gestos para con ellos. Es así que se corre la voz de su galantería y generosidad, llegando estas noticias a oídos del malvado **Nilbud**, el señor oscuro, que gobierna esta castigada tierra con puño de acero. Encerrado en su castillo-fortaleza, y verde de envidia por la popularidad de este extraño, ordena capturar a nuestro héroe y lo mantiene prisionero en una mazmorra, en el sótano de su castillo, desprovisto de todo confort.
+
+Durante su cautiverio, **Leunam** conoce a **Ordnael**, el mago, otro prisionero de **Nilbud**. Al ser su compañero de celda, rápidamente conoce su historia, un mago bondadoso que ha sido injustamente apresado, producto también de los celos del señor oscuro, y despojado de su magia.
+
+Sin embargo, **Ordnael** no está del todo rendido: él no puede hacer magia, pero lo que sus captores no saben, es que puede enseñar a otros a hacer hechizos. Y esto es justamente lo que hace: con el correr de los meses, a espaldas de sus carceleros, le enseña a **Leunam** un hechizo simple para defenderse, y a diseñar un plan para poder escapar.
+
+Gracias a este primer empujón, **Leunam** asume el desafío de derrotar a **Nilbud** y liberar a **Ordnael**, a fin de restaurar el orden y la prosperidad al reino de **Nodnol**.
