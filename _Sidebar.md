@@ -1,5 +1,5 @@
 # [Home][#]
-## [Diseño Juego][dsg]
+## Diseño Juego
 ### [Historia][dsg-his]
 * [Escenario][dsg-his-sce]
 * [Objetivo][dsg-his-obj]
@@ -15,7 +15,7 @@
 * [Highscores y persistencia][dsg-mec-svg]
 * [Controles][dsg-mec-ctr]
 ### [Modo Desarrollador][dsg-dev]
-## [Diseño Técnico][dst]
+## Diseño Técnico
 ### [Interfaz de Usuario][dst-uii]
 ### [Generación Procedural de Contenido (PCG)][dst-pcg]
 * [Simple Random Walk][dst-pcg-srw]
@@ -35,7 +35,6 @@
 ### [Integración con FIUBA CloudSync][dst-clu]
 
 [#]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
-[dsg]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego
 [dsg-his]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Historia
 [dsg-his-sce]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Historia-(escenario)
 [dsg-his-obj]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Historia-(objetivo)
@@ -51,7 +50,6 @@
 [dsg-mec-svg]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Mec%C3%A1nicas-(highscores-y-persistencia)
 [dsg-mec-ctr]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Mec%C3%A1nicas-(controles)
 [dsg-dev]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Modo-Desarrollador
-[dst]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico
 [dst-uii]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Interfaz-de-Usuario
 [dst-pcg]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Generaci%C3%B3n-Procedural-de-Contenido-(PCG)
 [dst-pcg-srw]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Generaci%C3%B3n-Procedural-de-Contenido-(PCG)-(simple-random-walk)
