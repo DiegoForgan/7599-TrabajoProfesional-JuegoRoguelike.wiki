@@ -4,7 +4,7 @@ Se dotará al sistema de un modo especial, seleccionable en las opciones, que fa
 * Pase de nivel.
 * Eliminación de enemigos visibles.
 * Recarga de vida al 100%.
-* Recarga de magia al 100%.
+* Recarga de magia (mana) al 100%.
 * Dump de nivel generado a disco (en archivo de texto, en forma de mapa).
 * Información general (tiempo transcurrido, algoritmo utilizado para general el nivel,
 etc.) en sobreimpreso en pantalla.
