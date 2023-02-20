@@ -32,6 +32,8 @@
 * [GameManager][dst-cla-gam]
 * [DungeonGenerator][dst-cla-dge]
 ### [Integración con FIUBA CloudSync][dst-clu]
+## Testing
+* [Esfuerzo de testing][tst]
 
 [#]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
 [dsg-his-sce]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Historia-(escenario)
@@ -63,3 +65,4 @@
 [dst-cla-gam]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Clases-(GameManager)
 [dst-cla-dge]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Clases-(DungeonGenerator)
 [dst-clu]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Integraci%C3%B3n-con-FIUBA-CloudSync
+[tst]: 
