@@ -1,5 +1,5 @@
 # [Home][#]
-## Diseño Juego
+## Juego Roguelike
 ### Historia
 * [Escenario][dsg-his-sce]
 * [Objetivo][dsg-his-obj]
