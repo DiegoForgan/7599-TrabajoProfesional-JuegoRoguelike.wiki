@@ -43,5 +43,34 @@ public class Sound
     public bool loop;          // indica si el sonido debe ser loopeado
     public AudioSource source; // componente de Unity para iniciar o detener el sonido
 }
+```  
+### PlaySound y StopSound  
+Con esta base tenemos la siguiente implementacion para el método _PlaySound_:  
+``` c#
+
+public void PlaySound(string name){
+      Sound s = findSoundClip(name);
+      s.source.Play();  
+}
 ```
+Gracias a las clases provistas por _Unity_, tenemos una implementación sencilla y bastante directa. Aqui vale la pena mencionar que el método _findSoundClip_ es quien buscará dentro del arreglo de objetos _Sound_ por el sonido deseado para luego ser reproducido por el _AudioSource_ correspondiente.  
+
+De forma análoga se comporta el método _StopSound_ por lo que no tiene mucho sentido detallarlo en esta sección pero que de todas maneras puede consultarse en el repositorio del proyecto.  
+
+### UpdateVolume
+
+Este método se encuentra implementado de la siguiente manera:
+
+``` c#
+public void UpdateVolume(float newVolumeLevel) {
+
+      foreach (Sound sound in sounds)
+      {
+          sound.source.volume = newVolumeLevel / 100;
+      }
+    }
+```  
+Donde es interesante destacar que cada sonido se actualiza de manera independiente por lo que hay que ir uno por uno actualizandolos.  
+A su vez el volumen debe ser ajustado en un valor contenido en el intervalo [0,1]. Esto ultimo motiva el uso de la parametrización dividiendo por la constante 100.
+
 
