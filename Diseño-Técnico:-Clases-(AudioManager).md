@@ -27,7 +27,9 @@ La clase en cuestion, se implementó siguiendo la idea de tener una base de dato
 Por este motivo, esta instancia permanece creada durante toda la ejecución de la aplicación y puede ser utilizada de igual manera en cualquier momento.  
 Como atributo de clase, contamos con un arreglo que almacena objetos de tipo _Sound_.  
 
-`public Sound[] sounds;`  
+``` c#
+public Sound[] sounds;
+```  
 
 A su vez, cada sound tiene asociado los siguientes atributos:  
 
