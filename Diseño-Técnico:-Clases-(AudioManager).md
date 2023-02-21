@@ -16,4 +16,30 @@ La instancia de esta clase debe ser única durante todo el ciclo de ejecucion de
 
 Por otro lado, esta clase debe hacer uso de los componentes que trae _Unity_ preparados para manipular sonidos. Estos componentes son conocidos con el nombre de _AudioSource_ (fuentes de sonido) y los _AudioClip_ (clips de audio). Son gestionados por el _AudioManager_ a traves de un _Array_ que conteniene todos los sonidos con su correspondiente _AudioSource_ que a su vez se encanrga de reproducir o detener cada _AudioClip_.  
 
+**Para mas informacion al respecto de estos componentes, revisar la documentacion oficial de _Unity_.:**
+* [AudioClip - Documentación](https://docs.unity3d.com/ScriptReference/AudioClip.html)  
+* [AudioSource](https://docs.unity3d.com/ScriptReference/AudioSource.html)
+
 _NOTA_: Es importante destacar que no se tuvieron en cuenta otras cosas para el diseño de la clase y posterior manipulacion del sonido ya que se trata de un juego en 2D. De acuerdo a lo que pudimos averiguar, al tener que lidiar con un esceneario en 3D es necesario tener en cuenta la espacialidad del sonido que será reproducido (por ejemplo: En un juego de tipo FPS, no es lo mismo escuchar disparos provenientes de una dirección u otra. La experiencia de juego se ve afectada por completo).
+
+## Implementación
+La clase en cuestion, se implementó siguiendo la idea de tener una base de datos en memoria con los clips de audio listos para ser reproducidos o detenidos en cualquier momento.   
+Por este motivo, esta instancia permanece creada durante toda la ejecución de la aplicación y puede ser utilizada de igual manera en cualquier momento.  
+Como atributo de clase, contamos con un arreglo que almacena objetos de tipo _Sound_.  
+
+`public Sound[] sounds;`  
+
+A su vez, cada sound tiene asociado los siguientes atributos:  
+
+``` c#
+public class Sound
+{
+    public string name;        // nombre del sonido
+    public AudioClip clip;     // clip de audio, es una referencia al archivo
+    public float volume;       // volumen al cual se reproducira el sonido
+    public float pitch = 1f;   // tono del sonido (se deja en 1 pues sino sonaria mas agudo/grave)
+    public bool loop;          // indica si el sonido debe ser loopeado
+    public AudioSource source; // componente de Unity para iniciar o detener el sonido
+}
+```
+
