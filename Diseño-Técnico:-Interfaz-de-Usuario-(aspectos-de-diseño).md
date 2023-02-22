@@ -24,23 +24,24 @@ Se optimizó la disposición de los distintos componentes para pantallas con pro
 
 ### Responsabilidades/Funciones
 
-Las funciones que debe realizar la clase _SessionManager_ son:
+Las funciones que debe realizar la clase _MainMenuManager_son:
 
-* Inicialización, Persistencia y Recuperación de la información de sesión mediante el uso de [PlayerPrefs](https://docs.unity3d.com/ScriptReference/PlayerPrefs.html):
-  * Nombre de usuario.
-  * Token de sesión.
-* Mantener el estado de inicio de sesión durante la ejecución del juego.
+* Inicializar el juego:
+  * SessionManager.
+  * SettingsManager.
+  * GameProgressManager.
+* Mostrar/ocultar los elementos de UI correspondientes según el estado del juego.
+* Actualizar la visibildad/interactibilidad de los elementos de UI según el estado del juego.
+* Validar los datos ingresados en los distintos formularios.
+* Cargar el _LevelLoader_ al iniciar o continuar una partida.
+* Persistir estado al salir del juego.
 
 ### Diseño de la Clase
-Esta clase se diseñó tomando como base _SettingsManager_. Dado que su funcionalidad es similar, y los valores son los mismos durante toda la ejecución del programa, se tomó la decisión de plantearla como una clase estática.
+Esta clase se diseñó como una clase estándar de _Unity_, por lo que cuenta con los métodos Awake(), Start() y Update(), que son aprovechados para funciones de incialización y acutalización de estado y presentación.
+
+En retrospectiva, consideramos que esta clase quedó demasiado compleja, y que podría desdoblarse en varias clases, cada una con responsabilidades más acotadas.
 
 ### Implementación
-Se trata de una clase muy simple, con cuatro tipos de métodos:
-
-* **Inicilización:** ejecuta al iniciar el juego, carga los settings del disco o asigna valores por default.
-* **Persistencia:** guarda a disco los valores.
-* **Operación de sesión**: permite consultar si el usuario está logueado, o setar o borrar una sesión con una sola llamada.
-* **Getters/Setters:** tienen la funcionalidad esperada para este tipo de métodos.
 
 A continuación mostramos la clase de interés junto con sus atributos y métodos. Para simplificar la lectura, se dejan únicamente las firmas de los métodos y se remueven aquellas anotaciones que son propias del motor _Unity_
 
