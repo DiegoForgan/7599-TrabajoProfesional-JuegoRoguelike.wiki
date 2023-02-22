@@ -1,13 +1,24 @@
 ## Introducción
-En esta seccion se describirá el objetivo y las particularidades de implementación acerca de la clase _SessionManager_.
+En esta seccion se describirá el objetivo y las particularidades de implementación de la interfaz de usuario del juego y de su clase controladora _MainMenuManager_.
 
+## Diseño
 
+A nivel interfaz de usuario, se compró un kit de elementos de UI para juegos de fantasía, que traía todo lo necesario para construir una UI con Look and Feel profesional. Se aclara que el diseño del _layout_ de la UI es propio, pero utilizando los elementos provistos por el kit.
 
+Se puede encontrar publicado por [PONETI](https://assetstore.unity.com/publishers/38930), en la _Asset Store_, [aquí](https://assetstore.unity.com/packages/2d/gui/classic-fantasy-rpg-ui-kit-193841).
 
+Se optimizó la disposición de los distintos componentes para pantallas con proporción 16:9, pero garantizando su correcto funcionamiento en pantallas 16:10 y 4:3. Todos los elementos del menú principal se encuentran nucleados en la escena "Menu", y son controlados por la calse _MainMenuManager_. Un listado no exhaustivo de las pantallas y componentes disponibles es:
 
-
-
-
+* Menú principal.
+* Pantalla de _Highscores_.
+* Pantalla de _How to Play_.
+* Pantalla de _Settings_.
+* Pantalla de _About_.
+* Panel de inicio de sesión.
+* Panel de sesión iniciada.
+* Pantalla de registro en FIUBA CloudSync.
+* Pantalla de pedido de recuperación de contraseña.
+* Cuadro de dialogo Alert/Confirm.
 
 ## Clase _MainMenuManager_
 
