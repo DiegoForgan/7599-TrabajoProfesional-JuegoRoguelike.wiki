@@ -39,8 +39,11 @@ Las funciones que debe realizar la clase _APIRequestHandler_ son:
 ### Diseño de la Clase
 Esta clase se diseñó como una clase estándar de _Unity_. Como se observa en la lista de responsabilidades, y dado el caracter asincrónico de los _requests_, se está utilizando esta clase para actualizar la intefaz de usuario luego de resueltos los requests. Esto dista de ser una situación ideal, y ha sido documentado en la sección de [Deuda técnica](https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/Documentaci%C3%B3n-del-Proyecto:-Reflexi%C3%B3n-(Deuda-t%C3%A9cnica)) de la Wiki de Documentación.
 
-Hemos barajado varias
+Hemos barajado varias soluciones para este caso, y creemos que la mejor opción sería la de dividir la responsabilidades que hoy tienen _MainMenuManager_ y _APIRequestHandler_ como mínimo en tres clases, según la siguiente propuesta:
 
+* **MainMenuManager:**
+* **MainMenuUIManager:**
+* **APIRequestHandler:** 
 
 ### Implementación
 
