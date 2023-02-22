@@ -9,14 +9,14 @@ Para poder comenzar, se necesitará navegar al repositorio de GitHub donde se en
 
 ## Build
 
-El build podrá ser generado para sistemas operativos Windows, macOS o Linux.
+El build podrá ser generado para sistemas operativos Windows, macOS o Linux. Se debe realizar siempre desde el sistema operativo deseado, es decir para generar un build para Linux, se deberán seguir estos pasos desde un SSOO Linux.
 
 1. Clonar el repositorio de código citado al comienzo de la página.
 2. Abrir **Unity Hub** e iniciar sesión.
-3. Hacer click en Open, y navegar al repositorio. Seleccionar la carpeta `First try rougelike`.
+3. Hacer click en Open, y navegar al repositorio. Seleccionar la carpeta `First Try Roguelike`.
 4. Hacer click en el signo de advertencia:
-  1. Elegir instalar editor, seleccionar la <ins>misma</ins> versión que figura reportada.
-  2. Agregar a la instalación el paquete "build support" para el sistema operativo deseado.
+    1. Elegir instalar editor, seleccionar la <ins>misma</ins> versión que figura reportada.
+    2. Agregar a la instalación el paquete "build support" para el sistema operativo deseado.
 5. Abrir el proyecto en **Unity Editor**.
 6. Navegar al menú "File -> Build Settings".
 7. Verificar las opciones, y hacer click en "Build"
