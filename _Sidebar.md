@@ -1,8 +1,8 @@
 # [Home][#]
 ## General
-* [Generación de ejecutables][tst]
-* [Esfuerzo de testing][tst]
-* [Assets y Arte][dst-ast]
+* [Generación de ejecutables][gen-exe]
+* [Esfuerzo de testing][gen-tst]
+* [Assets y Arte][gen-ast]
 ## Diseño Juego
 ### Historia
 * [Escenario][dsg-his-sce]
@@ -39,6 +39,9 @@
 * [GameProgressManager][dst-cla-dge]
 
 [#]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
+[gen-exe]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/General:-Generaci%C3%B3n-de-ejecutables
+[gen-tst]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Testing:-Esfuerzo-de-testing
+[gen-ast]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Assets
 [dsg-his-sce]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Historia-(escenario)
 [dsg-his-obj]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Historia-(objetivo)
 [dsg-his-ply]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Historia-(personajes)
@@ -59,13 +62,8 @@
 [dst-pcg-rmf]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Generaci%C3%B3n-Procedural-de-Contenido-(PCG)-(room-first)
 [dst-pcg-ele]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Generaci%C3%B3n-Procedural-de-Contenido-(PCG)-(placement-de-elementos)
 [dst-dda]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Dificultad-Adaptativa-(DDA)
-[dst-ast]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Assets
-[dst-ast-gfx]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Assets-(gr%C3%A1ficos)
-[dst-ast-sfx]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Assets-(sound-effects)
-[dst-ast-mus]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Assets-(m%C3%BAsica)
 [dst-cla]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Clases
 [dst-cla-aum]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Clases-(AudioManager)
 [dst-cla-gam]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Clases-(GameManager)
 [dst-cla-dge]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Clases-(DungeonGeneratorManager)
 [dst-clu]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Integraci%C3%B3n-con-FIUBA-CloudSync
-[tst]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Testing:-Esfuerzo-de-testing
