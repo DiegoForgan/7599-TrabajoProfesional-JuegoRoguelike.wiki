@@ -26,14 +26,26 @@ Los personajes diseñados son:
 
 ### Tilesets
 
-Se trbajó con un tileset gratuito, diseñado por el autor [Szadi Art.](https://assetstore.unity.com/publishers/40094). El tileset se puede consultar [aquí](https://assetstore.unity.com/packages/2d/environments/rogue-fantasy-castle-164725).
+Se trbajó con un tileset gratuito, diseñado por el autor [Szadi Art.](https://assetstore.unity.com/publishers/40094). El tileset se puede consultar [aquí](https://assetstore.unity.com/packages/2d/environments/rogue-fantasy-castle-164725). Con este recurso fue generado un nivel de demostración, como para ganar experienca con el sistema de _tiles_ y la organización en capas que utiliza Unity. Al momento de implemenar la generación procedural de contenido, se utilizó solamente un tile de piso y uno de pared.
 
-Como mencionamos en los [Próximos Pasos](https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/Documentaci%C3%B3n-del-Proyecto:-Reflexi%C3%B3n-(Pr%C3%B3ximos-Pasos)), se mejorará el diseño de los niveles con 2 tilesets de [Daniel Thomas](https://assetstore.unity.com/publishers/15413):
+Como mencionamos en los [Próximos Pasos](https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/Documentaci%C3%B3n-del-Proyecto:-Reflexi%C3%B3n-(Pr%C3%B3ximos-Pasos)), se mejorará el diseño gráfico de los niveles con 2 tilesets de [Daniel Thomas](https://assetstore.unity.com/publishers/15413):
 
 * [2D Hand Painted - Mine Tileset](https://assetstore.unity.com/packages/2d/environments/2d-hand-painted-mine-tileset-105810).
 * [2D Hand Painted - Dungeon Tileset](https://assetstore.unity.com/packages/2d/environments/2d-hand-painted-dungeon-tileset-42935).
 
 ### UI
+
+A nivel interfaz de usuario, se compró un kit de elementos de UI para juegos de fantasía, que traía todo lo necesario para construir una UI con Look and Feel profesional. Se aclara que el diseño del _layout_ de la UI es propio, pero utilizando los elementos provistos por el kit.
+
+Se puede encontrar publicado por [PONETI](https://assetstore.unity.com/publishers/38930), en la _Asset Store_, [aquí](https://assetstore.unity.com/packages/2d/gui/classic-fantasy-rpg-ui-kit-193841).
+
+### Otros elementos
+
+Existen además una serie de elementos que fueron descargados adicionalmente, todos ellos libres:
+
+* Ícono de la aplicación:
+* Ícono reloj de arena:
+* Imagen teclado: 
 
 ## Música y SFX
 
