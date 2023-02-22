@@ -29,28 +29,24 @@ La clase cuenta con métodos públicos que encapsulan las llamadas a las distint
 
 ### Responsabilidades/Funciones
 
-Las funciones que debe realizar la clase _MainMenuManager_ son:
+Las funciones que debe realizar la clase _APIRequestHandler_ son:
 
-* Inicializar el juego:
-  * SessionManager.
-  * SettingsManager.
-  * GameProgressManager.
-* Mostrar/ocultar los elementos de UI correspondientes según el estado del juego.
-* Actualizar la interactibilidad de los elementos de UI según el estado del juego.
-* Validar los datos ingresados en los distintos formularios.
-* Cargar el _LevelLoader_ al iniciar o continuar una partida.
-* Persistir estado al salir del juego.
+* Definir valores de URL de los servers.
+* Definir valores de paths base y querystring de consultas.
+* Implementar comunicación con la API del servicio FIUBA CloudSync.
+* Actualizar elementos de UI luego de resueltos los request.
 
 ### Diseño de la Clase
-Esta clase se diseñó como una clase estándar de _Unity_, por lo que cuenta con los métodos Awake(), Start() y Update(), que son aprovechados para funciones de incialización y acutalización de estado y presentación.
+Esta clase se diseñó como una clase estándar de _Unity_. Como se observa en la lista de responsabilidades, y dado el caracter asincrónico de los _requests_, se está utilizando esta clase para actualizar la intefaz de usuario luego de resueltos los requests. Esto dista de ser una situación ideal, y ha sido documentado en la sección de [Deuda técnica](https://github.com/juanmg0511/7599-TrabajoProfesional-Documentacion/wiki/Documentaci%C3%B3n-del-Proyecto:-Reflexi%C3%B3n-(Deuda-t%C3%A9cnica)) de la Wiki de Documentación.
 
-En retrospectiva, consideramos que esta clase quedó demasiado compleja, y que podría desdoblarse en varias clases, cada una con responsabilidades más acotadas.
+Hemos barajado varias
+
 
 ### Implementación
 
 A continuación mostramos la clase de interés junto con sus atributos y métodos. Para simplificar la lectura, se dejan únicamente las firmas de los métodos y se remueven aquellas anotaciones que son propias del motor _Unity_.
 
-#### Vista General a la clase _MainMenuManager_
+#### Vista General a la clase _APIRequestHandler_ 
 ```c#
 using System.Collections.Generic;
 using UnityEngine;
