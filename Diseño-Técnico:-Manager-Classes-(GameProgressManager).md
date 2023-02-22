@@ -19,7 +19,7 @@ Se trata de una clase muy simple, con tres tipos de métodos:
 
 * **Inicilización:** ejecuta al iniciar el juego, carga los settings del disco o asigna valores por default.
 * **Persistencia:** guarda a disco los valores.
-* **Getters/Setters:** los _getters_ de los settings pertenecientes al _developer mode_ devuelven siempre **false** a menos que el _developer mode_ se encuentre activado.
+* **Getters/Setters:**  tienen la funcionalidad esperada para este tipo de métodos.
 
 A continuación mostramos la clase de interés junto con sus atributos y métodos. Para simplificar la lectura, se dejan únicamente las firmas de los métodos y se remueven aquellas anotaciones que son propias del motor _Unity_
 
