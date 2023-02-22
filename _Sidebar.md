@@ -63,6 +63,6 @@
 [dst-cla]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Clases
 [dst-cla-aum]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Clases-(AudioManager)
 [dst-cla-gam]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Clases-(GameManager)
-[dst-cla-dge]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Clases-(DungeonGenerator)
+[dst-cla-dge]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Clases-(DungeonGeneratorManager)
 [dst-clu]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Integraci%C3%B3n-con-FIUBA-CloudSync
 [tst]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Testing:-Esfuerzo-de-testing
