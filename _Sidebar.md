@@ -30,6 +30,8 @@
 * [Placement de elementos][dst-pcg-ele]
 ### Dificultad Adaptativa (DDA)
 * [Implementación][dst-dda]
+### Game Loop
+* [Manejo de escenas][dst-gl-scn]
 ### Manager classes
 * [AudioManager][dst-cla-aum]
 * [GameManager][dst-cla-gam]
@@ -62,6 +64,7 @@
 [dst-pcg-rmf]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Generaci%C3%B3n-Procedural-de-Contenido-(PCG)-(room-first)
 [dst-pcg-ele]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Generaci%C3%B3n-Procedural-de-Contenido-(PCG)-(placement-de-elementos)
 [dst-dda]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Dificultad-Adaptativa-(DDA)-(implementaci%C3%B3n)
+[dst-gl-scn]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Game-Loop-(manejo-de-escenas)
 [dst-cla-aum]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Manager-Clases-(AudioManager)
 [dst-cla-gam]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Manager-Clases-(GameManager)
 [dst-cla-dge]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Manager-Clases-(DungeonGeneratorManager)
