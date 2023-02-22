@@ -8,7 +8,7 @@
 * [Escenario][dsg-his-sce]
 * [Objetivo][dsg-his-obj]
 * [Personajes][dsg-his-ply]
-### [Estructura de Niveles][dsg-lvl]
+### Estructura de Niveles
 * [Diseño General][dsg-his-gen]
 * [Objetivo de cada nivel][dsg-his-obj2]
 * [Bosses][dsg-his-bos]
@@ -47,7 +47,6 @@
 [dsg-his-sce]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Historia-(escenario)
 [dsg-his-obj]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Historia-(objetivo)
 [dsg-his-ply]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Historia-(personajes)
-[dsg-lvl]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Estructura-de-Niveles
 [dsg-his-gen]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Estructura-de-Niveles-(dise%C3%B1o-general)
 [dsg-his-obj2]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Estructura-de-Niveles-(objetivo-de-cada-nivel)
 [dsg-his-bos]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Estructura-de-Niveles-(bosses)
