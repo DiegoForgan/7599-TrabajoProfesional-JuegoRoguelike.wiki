@@ -6,6 +6,8 @@ En esta seccion se describirá el objetivo y las particularidades de implementac
 Las funciones que debe realizar la clase _GameProgressManager_son:
 
 * Inicialización, Persistencia y Recuperación del _game progress_ del jugador mediante el uso de [PlayerPrefs](https://docs.unity3d.com/ScriptReference/PlayerPrefs.html).
+* Definición de valores defaults para inicio de partida.
+* Definición de valores máximos y mínimos de dificultad.
 * Mantener el estado del _game progress_ durante la ejecución del juego.
 * Calcular _score_ obtebido al finalizar (ganar) una partida.
 * Serialización para sincronización de _game progress_ y _highscores_ con el servicio FIUBA CloudSync.
@@ -13,16 +15,17 @@ Las funciones que debe realizar la clase _GameProgressManager_son:
 ## Diseño de la Clase
 Esta clase se diseñó teniendo en cuenta que era necesario utilizarla en más de una escena. Como todos los objetos se instancian y se destruyen con la escena a la que pertenecen, se tomó la decisión de plantearla como una clase estática, siendo ésta la forma recomendada de comunicarse entre escenas en Unity.
 
-Mas precisamente, en este caso el usuario configura los settings en el menú principal, y el game loop debe consultar que _cheats_ se encuentran activados. La presistencia se maneja desde la escena que contiene el menú principal.
+Un tema interesante en el diseño de esta clase se dio con el manejo del tiempo. Si bien el tiempo en el juego se mide con un objeto de la clase _StopWatch_, tanto en FIUBA ClouSync como en _PlayerPrefs_ se almacena en forma de **string**. Esto se debe a que _PlayerPrefs_ no puede almacenar objetos complejos. Por este motivo se decidió encapsular toda la lógica de transformación en esta clase, recibiendo del juego objetos de la clase _TimeSpan_ (el formato al que se exporta un _StopWatch_) y realizando todas las conversiones -tanto para guardar como para cargar un tiempo- internamente.
+
+Mas precisamente, en este caso el progreso se carga o se inicializa al correr el juego, o iniciar sesión, todo desde el menú principal. Lo mismo podemos decir de la persistencia. Sin embargo, y lógicamente, el avance en el juego se da a medida que el usuario sorteando dungeons en la escena del game loop.
 
 ## Implementación
-Se trata de una clase simple, con seis tipos de métodos:
+Se trata de una clase simple, con cinco tipos de métodos:
 
 * **Inicilización:** ejecuta al iniciar el juego, carga los settings del disco o asigna valores por default.
 * **Persistencia:** guarda a disco los valores.
-*
-*
-*
+* **Operación de Game Progress:** permite consultar si el juego está finalizado, si el jugador puede continuar partida o resetear el estado, entre otras operaciones.
+* **Operación de serialización:** devuelve un JSON con el objeto esperado por la API para actualizar o crear un registro de _game progress_ o _highscore_, con el estado actual. En el caso de _game progress_, también puede devolver opcionalmente un estado inicial.
 * **Getters/Setters:**  tienen la funcionalidad esperada para este tipo de métodos.
 
 A continuación mostramos la clase de interés junto con sus atributos y métodos. Para simplificar la lectura, se dejan únicamente las firmas de los métodos y se remueven aquellas anotaciones que son propias del motor _Unity_
