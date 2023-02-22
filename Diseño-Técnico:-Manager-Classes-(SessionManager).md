@@ -5,7 +5,7 @@ En esta seccion se describirá el objetivo y las particularidades de implementac
 
 Las funciones que debe realizar la clase _SessionManager_ son:
 
-* Inicialización, Persistencia y Recuperación de la información de sesión mediante el uso de [PlayerPrefs](https://docs.unity3d.com/ScriptReference/PlayerPrefs.html).
+* Inicialización, Persistencia y Recuperación de la información de sesión mediante el uso de [PlayerPrefs]:(https://docs.unity3d.com/ScriptReference/PlayerPrefs.html):
   * Nombre de usuario.
   * Token de sesión.
 * Mantener el estado de inicio de sesión durante la ejecución del juego.
