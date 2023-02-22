@@ -66,5 +66,5 @@
 [dst-cla-gam]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Clases-(GameManager)
 [dst-cla-dge]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Clases-(DungeonGeneratorManager)
 [dst-cla-set]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Manager-Classes-(SettingsManager)
-[dst-cla-ses]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Manager-Classes-(SettingsManager)
-[dst-cla-gpm]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Manager-Classes-(SettingsManager)
+[dst-cla-ses]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Manager-Classes-(SessionManager)
+[dst-cla-gpm]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Manager-Classes-(GameProgressManager)
