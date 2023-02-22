@@ -23,7 +23,7 @@ Se trata de una clase muy simple, con tres tipos de métodos:
 
 A continuación mostramos la clase de interés junto con sus atributos y métodos. Para simplificar la lectura, se dejan únicamente las firmas de los métodos y se remueven aquellas anotaciones que son propias del motor _Unity_
 
-### Vista General a la clase _SettingsManager_
+### Vista General a la clase _SessionManager_
 ```c#
 using UnityEngine;
 
