@@ -20,7 +20,7 @@ Los personajes diseñados son:
 * Dark Witch.
 * Goblin / Grunt.
 * Ogre.
-* Defensive Structure (Arquero).
+* Defensive Structure (Arquera).
 * Dungeon Master (mid-level boss).
 * Nilbud the Dark Lord (final boss).
 
