@@ -2,7 +2,7 @@ Para atacar el testing del juego recurrimos a un método más "artesanal" que co
 
 ## Pruebas Unitarias
 
-* A nivel de desarrollo, se realizó testing unitario de cada funcionalidad agregada. Esto ocurre en el ambiente de cada desarrollador, con metodología de caja blanca.
+* A nivel de desarrollo, se realizó testing unitario de cada funcionalidad agregada. Esto ocurrió en el ambiente de cada desarrollador, con metodología de caja blanca.
 * Al hacer un _pull request_ y requerir la revisión por parte del compañero, también se testeó con la misma metodología y en caso de requerir correcciones, eran solicitadas al autor.
 
 ## Pruebas de integración
