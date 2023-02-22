@@ -168,7 +168,7 @@ public class APIRequestHandler : MonoBehaviour
     private string GetJsonStringUpdateUserData();
     // Sends the request to update a user, in the profile screen 
     private IEnumerator UpdateUserRequest();
-	// Generates a json object from the change avatar form
+    // Generates a json object from the change avatar form
     // Ready to be posted to the server
     private string GetJsonStringChangeAvatarData();
     // Sends the request to reset an avatar, in the profile screen 
@@ -176,7 +176,7 @@ public class APIRequestHandler : MonoBehaviour
     // Generates a json object from the change password form
     // Ready to be posted to the server
     private string GetJsonStringChangePasswordData();
-	// Sends the request to reset a password, in the profile screen 
+    // Sends the request to reset a password, in the profile screen 
     private IEnumerator ChangeUserPasswordRequest();
     // Sends the request to post a new highscore
     private IEnumerator PostNewHighScoreRequest(string postHighsocreJson);
@@ -188,6 +188,5 @@ public class APIRequestHandler : MonoBehaviour
     private void showResponseData(UnityWebRequestResponseDTO response);
     // Updates the Game Progress level and difficulty shown on the main menu
     private void UpdateGameProgressBadge();
-}
 }
 ```
