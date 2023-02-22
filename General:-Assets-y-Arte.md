@@ -15,6 +15,7 @@ Se trabajó con un generador de personajes creado por _Daniel Thomas_ que se pue
 
 Los personajes diseñados son:
 
+* Leunam the Knight (personaje principal).
 * Dark Witch.
 * Goblin / Grunt.
 * Ogre.
