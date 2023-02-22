@@ -41,9 +41,11 @@ Esta clase se diseñó como una clase estándar de _Unity_. Como se observa en l
 
 Hemos barajado varias soluciones para este caso, y creemos que la mejor opción sería la de dividir la responsabilidades que hoy tienen _MainMenuManager_ y _APIRequestHandler_ como mínimo en tres clases, según la siguiente propuesta:
 
-* **MainMenuManager:**
-* **MainMenuUIManager:**
-* **APIRequestHandler:** 
+* **MainMenuManager:** Lógica del juego asociada a la escena del menú principal.
+* **MainMenuUIManager:** Lógica de UI asociada a la escena del menú principal.
+* **APIRequestHandler:** Requests a la API.
+
+Escencialmente la propuesta consiste en crear una nueva clase para manejar la UI del menú principal, y así acotar responsabilidades y hacer las clases más compactas y claras.
 
 ### Implementación
 
