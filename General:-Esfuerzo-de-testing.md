@@ -7,7 +7,7 @@ Para atacar el testing del juego recurrimos a un método más "artesanal" que co
 
 ## Pruebas de integración
 
-Las pruebas de integración, ya sea entre los distintos componentes del juego o bien del resto de la solución, se llevó a cabo generando _builds_, que eran testeados por los desarrolladores en forma independiente. Los _bugs_ identificados eran levantados como tarjetas en el tablero de [Trello](https://trello.com/b/jpnfDYNv/escape-from-nodnol) del proyecto.
+Las pruebas de integración, ya sea entre los distintos componentes del juego o bien con el resto de la solución, se llevó a cabo generando _builds_, que eran testeados por los desarrolladores en forma independiente. Los _bugs_ identificados eran levantados como tarjetas en el tablero de [Trello](https://trello.com/b/jpnfDYNv/escape-from-nodnol) del proyecto.
 
 A mediados del mes de Enero de 2023 se trabajó intensamente en la generación de una _demo_ jugable, que fue entregada al tutor. Con esta demo, se armó un equipo de unos 5 testers, entre familiares y amigos con los que se hizo la siguiente actividad:
 
