@@ -40,8 +40,8 @@
 
 [#]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
 [gen-exe]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/General:-Generaci%C3%B3n-de-ejecutables
-[gen-tst]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Testing:-Esfuerzo-de-testing
-[gen-ast]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Assets
+[gen-tst]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/General:-Esfuerzo-de-testing
+[gen-ast]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/General:-Assets-y-Arte
 [dsg-his-sce]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Historia-(escenario)
 [dsg-his-obj]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Historia-(objetivo)
 [dsg-his-ply]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Historia-(personajes)
