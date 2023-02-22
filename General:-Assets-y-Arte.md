@@ -12,7 +12,7 @@ Los gráficos utilizados comprenden diversas categorías, que presentamos a cont
 
 ### Personajes
 
-Se trabajó con un generador de personajes creado por [Daniel Thomas](https://assetstore.unity.com/publishers/15413)_ que se puede consultar [aqui](https://assetstore.unity.com/packages/2d/characters/2d-customizable-characters-222537). Con este generador fueron diseñados todos los _prefabs_ de los personajes, que luego hubo que incorporar a nuestras mecánicas y escenas.
+Se trabajó con un generador de personajes creado por [Daniel Thomas](https://assetstore.unity.com/publishers/15413) que se puede consultar [aqui](https://assetstore.unity.com/packages/2d/characters/2d-customizable-characters-222537). Con este generador fueron diseñados todos los _prefabs_ de los personajes, que luego hubo que incorporar a nuestras mecánicas y escenas.
 
 Los personajes diseñados son:
 
