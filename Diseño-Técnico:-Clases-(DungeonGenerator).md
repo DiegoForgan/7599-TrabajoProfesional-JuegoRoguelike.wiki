@@ -11,6 +11,8 @@ Las funciones que debe realizar la clase _DungeonGeneratorManager_ son:
 * Ejecutar las tareas de manera ordenada y en sintonía con el _flow_ del juego para no entrar en potenciales errores
 
 ## Diseño de la Clase
+Esta clase se diseñó teniendo en cuenta que iba a ser la gestora de todas las interacciones que involucren crear un nuevo calabozo desde cero.
+Por ese motivo, es importante que se mantenga instanciada durante todo el loop principal de juego (esto implica desde el inicio de la primer cutscene o cinemática hasta el final del epilogo o que el jugador decida salir por voluntad propia y volver al menú principal).
  _GenerateDungeonUsingRandomAlgorithm_, _GenerateRandomWalkDungeon_, _GenerateCorridorFirstDungeon_, _GenerateRoomFirstDungeon_
 
 
