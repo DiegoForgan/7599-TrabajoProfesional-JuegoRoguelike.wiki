@@ -3,7 +3,7 @@ En esta seccion se describirá las características de diseño e implementación
 
 ## Diseño
 
-El juego se diseñó para que toda la comunicación con la API se produzca desde la escena "Menu". Por lo tanto, esta clase tiene como responsabilidad hacer las llamadas a la API. Para ello, se apoya a su vez en la clase _APIRequestHandler_, que implementa las llamadas mediante [UnityWebRequet](https://docs.unity3d.com/ScriptReference/Networking.UnityWebRequest.html).
+El juego se diseñó para que toda la comunicación con la API se produzca desde la escena "Menu". Por lo tanto, su clase controladora, _MainMenuManager_ tiene como responsabilidad hacer las llamadas a la API. Para ello, se apoya a su vez en la clase _APIRequestHandler_, que implementa las llamadas mediante [UnityWebRequet](https://docs.unity3d.com/ScriptReference/Networking.UnityWebRequest.html).
 
 Los mensajes desde y hacia la API se realizan en el formato JSON, para lo que se cuenta con clases accesorias con la implementación del formato esperado, y su serialización y des-serialización en forma sencilla.
 
