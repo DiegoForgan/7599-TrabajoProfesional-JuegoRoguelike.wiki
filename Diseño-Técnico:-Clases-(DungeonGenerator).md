@@ -54,3 +54,38 @@ Dentro de las opciones tenemos:
 
 **NOTA:** Se tomó la decision de quitar al algoritmo de _Random Walk_ para los casos de calabozos convencionales ya que presentaban problemas en su diseño para generar niveles desafiantes con varios enemigos. Por ese motivo, se utiliza dicho algoritmo únicamente para los enfrentamientos con los _Boss_ (jefes).
 
+### DumpLevelToFile
+Este método cuenta con la siguiente implementación:
+
+``` c#
+public void DumpLevelToFile() {
+
+        Debug.Log("Dumping level to file...");
+
+        DateTime now = DateTime.Now;
+        CultureInfo.CurrentCulture = CultureInfo.InvariantCulture;
+
+        string filePath = "./" +
+                          "Escape.from.NODNOL.v" +
+                          Application.version +
+                          ".level.dump." +
+                          now.ToFileTime() + 
+                          ".txt";
+        StreamWriter writer = new StreamWriter(filePath, false);
+        writer.Write("Escape from NODNOL - v" + Application.version + "\n");
+        writer.Write("Level dump" + "\n");
+        writer.Write("" + "\n");
+        writer.Write("Date generated: " + now.ToLocalTime() + "\n");
+        writer.Write("Algorithm used: " + algorithmName + "\n");
+        writer.Write(dungeon.ExportDungeon());
+        writer.Write("\n");
+        writer.Close();
+
+        Debug.Log("Done!");
+    }
+```  
+Por la implementacion del método, podemos ver que ademas del calabozo en si (representado mediante caracteres), se exporta mas información complementaria al mismo como pueden ser:  
+
+* Version de la Aplicacion
+* Timestamp de cuando se realiza el dump del nivel
+* Nombre del algoritmo utilizado como estrategia para generar todo el nivel
