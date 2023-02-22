@@ -1,13 +1,14 @@
 ## Introducción
-En esta seccion se describirá el objetivo y las particularidades de implementación acerca de la clase _GameProgressManager_.  
+En esta seccion se describirá el objetivo y las particularidades de implementación acerca de la clase _GameProgressManager_. Se trata de una de las clases mas importantes del juego, dado que guarda el avance (_game progress_) y puntaje (_score_) del jugador, y permite continuar una partida.
 
 ## Responsabilidades/Funciones
 
 Las funciones que debe realizar la clase _GameProgressManager_son:
 
-* Inicialización, Persistencia y Recuperación de los settings configurados por el usuario mediante el uso de [PlayerPrefs](https://docs.unity3d.com/ScriptReference/PlayerPrefs.html).
-* Mantener el estado de los settings durante la ejecución del juego.
-* Reportar si un setting es válido de aplicar, si se trata de un _cheat_ del _developer mode_.
+* Inicialización, Persistencia y Recuperación del _game progress_ del jugador mediante el uso de [PlayerPrefs](https://docs.unity3d.com/ScriptReference/PlayerPrefs.html).
+* Mantener el estado del _game progress_ durante la ejecución del juego.
+* Calcular _score_ obtebido al finalizar (ganar) una partida.
+* Serialización para sincronización de _game progress_ y _highscores_ con el servicio FIUBA CloudSync.
 
 ## Diseño de la Clase
 Esta clase se diseñó teniendo en cuenta que era necesario utilizarla en más de una escena. Como todos los objetos se instancian y se destruyen con la escena a la que pertenecen, se tomó la decisión de plantearla como una clase estática, siendo ésta la forma recomendada de comunicarse entre escenas en Unity.
@@ -15,10 +16,13 @@ Esta clase se diseñó teniendo en cuenta que era necesario utilizarla en más d
 Mas precisamente, en este caso el usuario configura los settings en el menú principal, y el game loop debe consultar que _cheats_ se encuentran activados. La presistencia se maneja desde la escena que contiene el menú principal.
 
 ## Implementación
-Se trata de una clase muy simple, con tres tipos de métodos:
+Se trata de una clase simple, con seis tipos de métodos:
 
 * **Inicilización:** ejecuta al iniciar el juego, carga los settings del disco o asigna valores por default.
 * **Persistencia:** guarda a disco los valores.
+*
+*
+*
 * **Getters/Setters:**  tienen la funcionalidad esperada para este tipo de métodos.
 
 A continuación mostramos la clase de interés junto con sus atributos y métodos. Para simplificar la lectura, se dejan únicamente las firmas de los métodos y se remueven aquellas anotaciones que son propias del motor _Unity_
