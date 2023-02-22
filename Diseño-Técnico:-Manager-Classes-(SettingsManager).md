@@ -9,7 +9,8 @@ Las funciones que debe realizar la clase _SettingsManager_ son:
 * Reportar si un setting es válido de aplicar, si se trata de un _cheat_ del _developer mode_.
 
 ## Diseño de la Clase
-Esta clase se diseñó teniendo en cuenta que era necesario utilizarla en más de una escena. Como todos los objectos se instancias y se destruyen con la escena a la que pertenecen, se tomó la decisión de plantearla como una clase estática, siendo esta la forma recomendada de comunicarse entre escenas en Unity.
+Esta clase se diseñó teniendo en cuenta que era necesario utilizarla en más de una escena. Como todos los objetos se instancian y se destruyen con la escena a la que pertenecen, se tomó la decisión de plantearla como una clase estática, siendo ésta la forma recomendada de comunicarse entre escenas en Unity.
+
 Mas precisamente, en este caso el usuario configura los settings en el menú principal, y el game loop debe consultar que _cheats_ se encuentran activados. La presistencia se maneja desde la escena que contiene el menú principal.
 
 ## Implementación
