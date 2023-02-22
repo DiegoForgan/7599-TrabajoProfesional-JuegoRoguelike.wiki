@@ -15,7 +15,7 @@ Esta clase sorpresivamente no fue concebida inicialmente en el desarrollo del ju
 A medida que el desarrollo fue creciendo e implementando nuevas cosas como el Menu Principal o el _gameloop_ completo, se volvió necesario tener un componente que orqueste a los demas.
 Esta clase junto con otras mas mencionadas, implementa un patrón _singleton_ para instanciarse una sola vez durante la ejecución de la aplicación. Por otro lado también tiene referencias a ciertos apartados de la interfaz gráfica ya que puede decidir cuando una u otra pueden ser mostradas en pantalla.
 
-## Implementación
+## Implementación más significativa
 A continuacion mostramos la clase de interes junto con sus atributos y métodos. Para simplificar la lectura, se dejan unicamente las firmas de los métodos y se remueven aquellas anotaciones que son propias del motor _Unity_
 
 ### Vista General a la clase _GameManager_
