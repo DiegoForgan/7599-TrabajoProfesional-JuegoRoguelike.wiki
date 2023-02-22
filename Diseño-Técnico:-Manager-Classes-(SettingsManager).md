@@ -6,6 +6,7 @@ En esta seccion se describirá el objetivo y las particularidades de implementac
 Las funciones que debe realizar la clase _SettingsManager_ son:
 
 * Inicialización, Persistencia y Recuperación de los settings configurados por el usuario mediante el uso de [PlayerPrefs](https://docs.unity3d.com/ScriptReference/PlayerPrefs.html).
+* Definir settings por default.
 * Mantener el estado de los settings durante la ejecución del juego.
 * Reportar si un setting es válido de aplicar, si se trata de un _cheat_ del _developer mode_.
 
