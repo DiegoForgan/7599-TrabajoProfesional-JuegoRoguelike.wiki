@@ -15,11 +15,11 @@ Mas precisamente, en este caso el usuario configura los settings en el menú pri
 ## Implementación
 Se trata de una clase muy simple, con tres tipos de métodos:
 
-* Inicializador: ejecuta al iniciar el juego, carga los settings del disco o asigna valores por default.
-* Persistidor: guarda a disco los valores.
-* Getters/Setters
+* **Inicilización:** ejecuta al iniciar el juego, carga los settings del disco o asigna valores por default.
+* **Persistencia:** guarda a disco los valores.
+* **Getters/Setters:** los _getters_ de los settings pertenecientes al _developer mode devuelven siempre **false** a menos que el _developer mode_ se encuentre activado.
 
-A continuacion mostramos la clase de interes junto con sus atributos y métodos. Para simplificar la lectura, se dejan unicamente las firmas de los métodos y se remueven aquellas anotaciones que son propias del motor _Unity_
+A continuación mostramos la clase de interés junto con sus atributos y métodos. Para simplificar la lectura, se dejan únicamente las firmas de los métodos y se remueven aquellas anotaciones que son propias del motor _Unity_
 
 ### Vista General a la clase _SettingsManager_
 ```c#
@@ -66,27 +66,27 @@ public static class SettingsManager
 
     // Getters
     // Returns the current value for setting "Sound Volume"
-    public static int GetSoundVolume() { return soundVolume; }
+    public static int GetSoundVolume();
     // Returns the current value for setting "Starting Difficulty"
-    public static int GetStartingDifficulty() { return startingDifficulty; }
+    public static int GetStartingDifficulty();
     // Returns the current value for setting "Developer Mode ON"
-    public static bool GetDeveloperModeOn() { return developerModeOn; }
+    public static bool GetDeveloperModeOn();
     // Returns the current value for setting "Use QA Servers ON"
-    public static bool GetUseQaServersOn() { return (developerModeOn && useQaServersOn); }
+    public static bool GetUseQaServersOn();
     // Returns the current value for setting "Regenerate Dungon ON"
-    public static bool GetRegenerateDungeonOn() { return (developerModeOn && regenerateDungeonOn); }
+    public static bool GetRegenerateDungeonOn();
     // Returns the current value for setting "Load Next Level ON"
-    public static bool GetLoadNextLevelOn() { return (developerModeOn && loadNextLevelOn); }
+    public static bool GetLoadNextLevelOn();
     // Returns the current value for setting "Kill Enemies ON"
-    public static bool GetKillEnemiesOn() { return (developerModeOn && killEnemiesOn); }
+    public static bool GetKillEnemiesOn();
     // Returns the current value for setting "Regenerate Health ON"
-    public static bool GetInfiniteHealthOn() { return (developerModeOn && infiniteHealthOn); }
+    public static bool GetInfiniteHealthOn();
     // Returns the current value for setting "Regenerate Mana ON"
-    public static bool GetInfiniteManaOn() { return (developerModeOn && infiniteManaOn); }
+    public static bool GetInfiniteManaOn();
     // Returns the current value for setting "Level Dump ON"
-    public static bool GetLevelDumpOn() { return (developerModeOn && levelDumpOn); }
+    public static bool GetLevelDumpOn();
     // Returns the current value for setting "Show Info ON"
-    public static bool GetShowInfoOn() { return (developerModeOn && showInfoOn); }
+    public static bool GetShowInfoOn();
 
     // Setters
     // Sets the current value for setting "Sound Volume"
