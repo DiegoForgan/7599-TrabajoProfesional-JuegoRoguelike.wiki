@@ -43,9 +43,10 @@ Se puede encontrar publicado por [PONETI](https://assetstore.unity.com/publisher
 
 Existen además una serie de elementos que fueron descargados adicionalmente, todos ellos libres:
 
-* Ícono de la aplicación:
-* Ícono reloj de arena:
-* Imagen teclado: 
+* Ícono de la aplicación: [Letter s n sn ns logo design simple vector image](https://www.vectorstock.com/royalty-free-vector/letter-s-n-sn-ns-logo-design-simple-vector-27234142).
+* Ícono reloj de arena: [Hourglass with sand props game icons user assets](https://www.freepik.com/free-vector/hourglass-with-sand-props-game-icons-user-assets_35125204.htm).
+* Imagen teclado: []().
+* Imagen mouse: [Vector illustration of a linear white flat icon of a digital wireless computer mouse with buttons and wheel on a white background with a black stroke. Concept computer digital technologies](https://www.vecteezy.com/vector-art/13280144-vector-illustration-of-a-linear-white-flat-icon-of-a-digital-wireless-computer-mouse-with-buttons-and-wheel-on-a-white-background-with-a-black-stroke-concept-computer-digital-technologies).
 
 ## Música y SFX
 
