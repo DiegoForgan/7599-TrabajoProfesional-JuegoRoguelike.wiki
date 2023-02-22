@@ -2,6 +2,7 @@
 ## General
 * [Generación de ejecutables][tst]
 * [Esfuerzo de testing][tst]
+* [Assets y Arte][dst-ast]
 ## Diseño Juego
 ### Historia
 * [Escenario][dsg-his-sce]
@@ -18,7 +19,7 @@
 * [Controles][dsg-mec-ctr]
 ### [Modo Desarrollador][dsg-dev]
 ## Diseño Técnico
-### [Interfaz de Usuario]
+### Interfaz de Usuario
 * [Aspectos de diseño][dst-uii]
 * [Integración con FIUBA CloudSync][dst-clu]
 ### [Generación Procedural de Contenido (PCG)][dst-pcg]
@@ -28,8 +29,7 @@
 * [Room First][dst-pcg-rmf]
 * [Placement de elementos][dst-pcg-ele]
 ### [Dificultad Adaptativa (DDA)][dst-dda]
-### [Clases][dst-cla]
-* [Assets][dst-ast]
+### Manager classes
 * [AudioManager][dst-cla-aum]
 * [GameManager][dst-cla-gam]
 * [DungeonGeneratorManager][dst-cla-dge]
