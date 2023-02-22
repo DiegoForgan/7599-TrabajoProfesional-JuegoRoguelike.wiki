@@ -31,7 +31,7 @@ Las funciones que debe realizar la clase _MainMenuManager_ son:
   * SettingsManager.
   * GameProgressManager.
 * Mostrar/ocultar los elementos de UI correspondientes según el estado del juego.
-* Actualizar la visibildad/interactibilidad de los elementos de UI según el estado del juego.
+* Actualizar la interactibilidad de los elementos de UI según el estado del juego.
 * Validar los datos ingresados en los distintos formularios.
 * Cargar el _LevelLoader_ al iniciar o continuar una partida.
 * Persistir estado al salir del juego.
