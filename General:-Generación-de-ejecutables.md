@@ -1,1 +1,29 @@
-X
+En esta sección se detallaran los pasos necesarios para poder ejecutar el juego a partir de los archivos disponibles en el repositorio de código.
+
+## Requisitos previos
+
+Para poder comenzar, se necesitará navegar al repositorio de GitHub donde se encuentra disponible el código fuente: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike. Se asume que no se cuenta con una instalación previa de Unity.
+
+1. Contar con cuenta en [Unity](https://unity.com/). Se puede usar la licencia gratuita.
+2. Descargar e instalar la aplicación **Unity Hub**.
+
+## Build
+
+El build podrá ser generado para sistemas operativos Windows, macOS o Linux.
+
+1. Clonar el repositorio de código citado al comienzo de la página.
+2. Abrir **Unity Hub** e iniciar sesión.
+3. Hacer click en Open, y navegar al repositorio. Seleccionar la carpeta `First try rougelike`.
+4. Hacer click en el signo de advertencia:
+  i. Elegir instalar editor, seleccionar la <ins>misma</ins> versión que figura reportada.
+  ii. Agregar a la instalación el paquete "build support" para el sistema operativo deseado.
+5. Abrir el proyecto en **Unity Editor**.
+6. Navegar al menú "File -> Build Settings".
+7. Verificar las opciones, y hacer click en "Build"
+8. Elegir la carpeta de destino, y tipear el nombre del ejecutable (sugerimos usar "Escape from NODNOL").
+
+Cumplidos estos pasos, el sistema generará el ejecutable, una carpeta para los casos Windows y Linux, y un AppBundle para el caso de macOS.
+
+## Ejecución
+
+Para ejecutar el juego simplemente se debe hacer doble click en el ejecutable. No existe un requerimiento fuerte de Hardware para correrlo.
