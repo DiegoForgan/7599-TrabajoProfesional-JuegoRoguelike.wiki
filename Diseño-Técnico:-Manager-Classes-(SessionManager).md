@@ -21,7 +21,7 @@ Se trata de una clase muy simple, con cuatro tipos de métodos:
 * **Operación de sesión**: permite consultar si el usuario está logueado, o setar o borrar una sesión con una sola llamada.
 * **Getters/Setters:** tienen la funcionalidad esperada para este tipo de métodos.
 
-A continuación mostramos la clase de interés junto con sus atributos y métodos. Para simplificar la lectura, se dejan únicamente las firmas de los métodos y se remueven aquellas anotaciones que son propias del motor _Unity_
+A continuación mostramos la clase de interés junto con sus atributos y métodos. Para simplificar la lectura, se dejan únicamente las firmas de los métodos y se remueven aquellas anotaciones que son propias del motor _Unity_.
 
 ### Vista General a la clase _SessionManager_
 ```c#
