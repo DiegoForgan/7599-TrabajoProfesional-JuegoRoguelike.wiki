@@ -22,7 +22,7 @@ Se trata de una clase muy simple, con tres tipos de métodos:
 * **Persistencia:** guarda a disco los valores.
 * **Getters/Setters:** los _getters_ de los settings pertenecientes al _developer mode_ devuelven siempre **false** a menos que el _developer mode_ se encuentre activado.
 
-A continuación mostramos la clase de interés junto con sus atributos y métodos. Para simplificar la lectura, se dejan únicamente las firmas de los métodos y se remueven aquellas anotaciones que son propias del motor _Unity_
+A continuación mostramos la clase de interés junto con sus atributos y métodos. Para simplificar la lectura, se dejan únicamente las firmas de los métodos y se remueven aquellas anotaciones que son propias del motor _Unity_.
 
 ### Vista General a la clase _SettingsManager_
 ```c#
