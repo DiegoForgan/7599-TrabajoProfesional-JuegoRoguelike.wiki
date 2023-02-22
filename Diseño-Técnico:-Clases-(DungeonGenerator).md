@@ -47,8 +47,10 @@ public class DungeonGeneratorManager : MonoBehaviour
 
 Este conjunto de métodos se encargan de pedirle al generador correspondiente que se ocupe de crear un nivel acorde a las características solicitadas.  
 Dentro de las opciones tenemos:
-* _GenerateRandomWalkDungeon_
-* _GenerateRoomFirstDungeon_
-* _GenerateCorridorFirstDungeon_
-* _GenerateDungeonUsingRandomAlgorithm_
+* _GenerateRandomWalkDungeon_: Generación de dungeon usando el algoritmo de _Random Walk_
+* _GenerateRoomFirstDungeon_: Generación de dungeon usando el algoritmo de _Room First_
+* _GenerateCorridorFirstDungeon_: Generación de dungeon usando el algoritmo de _Corridor First_
+* _GenerateDungeonUsingRandomAlgorithm_: Generacion de dungeons usando un algoritmo _al azar_ entre _Room First_ y _Corridor First_  
+
+**NOTA:** Se tomó la decision de quitar al algoritmo de _Random Walk_ para los casos de calabozos convencionales ya que presentaban problemas en su diseño para generar niveles desafiantes con varios enemigos. Por ese motivo, se utiliza dicho algoritmo únicamente para los enfrentamientos con los _Boss_ (jefes).
 
