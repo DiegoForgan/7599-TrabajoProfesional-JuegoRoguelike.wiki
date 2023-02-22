@@ -20,8 +20,8 @@
 ### [Modo Desarrollador][dsg-dev]
 ## Diseño Técnico
 ### Interfaz de Usuario
-* [Aspectos de diseño][dst-uii]
-* [Integración con FIUBA CloudSync][dst-clu]
+* [Aspectos de diseño][dst-ui-adi]
+* [Integración con FIUBA CloudSync][dst-ui-clu]
 ### Generación Procedural de Contenido (PCG)
 * [Simple Random Walk][dst-pcg-srw]
 * [Binary Space Partitioning (BSP)][dst-pcg-bsp]
@@ -54,7 +54,8 @@
 [dsg-mec-svg]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Mec%C3%A1nicas-(highscores-y-persistencia)
 [dsg-mec-ctr]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Mec%C3%A1nicas-(controles)
 [dsg-dev]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Modo-Desarrollador
-[dst-uii]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Interfaz-de-Usuario
+[dst-ui-adi]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Interfaz-de-Usuario
+[dst-ui-clu]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Integraci%C3%B3n-con-FIUBA-CloudSync
 [dst-pcg]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Generaci%C3%B3n-Procedural-de-Contenido-(PCG)
 [dst-pcg-srw]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Generaci%C3%B3n-Procedural-de-Contenido-(PCG)-(simple-random-walk)
 [dst-pcg-bsp]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Generaci%C3%B3n-Procedural-de-Contenido-(PCG)-(binary-space-partitioning)
@@ -66,4 +67,4 @@
 [dst-cla-aum]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Clases-(AudioManager)
 [dst-cla-gam]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Clases-(GameManager)
 [dst-cla-dge]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Clases-(DungeonGeneratorManager)
-[dst-clu]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Integraci%C3%B3n-con-FIUBA-CloudSync
+
