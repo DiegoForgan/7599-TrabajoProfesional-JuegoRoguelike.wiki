@@ -3,22 +3,27 @@ En esta seccion se describirá las características de diseño e implementación
 
 ## Diseño
 
-A nivel interfaz de usuario, se compró un kit de elementos de UI para juegos de fantasía, que traía todo lo necesario para construir una UI con Look and Feel profesional. Se aclara que el diseño del _layout_ de la UI es propio, pero utilizando los elementos provistos por el kit.
+El juego se diseñó para que toda la comunicación con la API se produzca desde la escena "Menu". Por lo tanto, esta clase tiene como responsabilidad hacer las llamadas a la API. Para ello, se apoya a su vez en la clase _APIRequestHandler_, que implementa las llamadas mediante [UnityWebRequet](https://docs.unity3d.com/ScriptReference/Networking.UnityWebRequest.html).
 
-Se puede encontrar publicado por [PONETI](https://assetstore.unity.com/publishers/38930), en la _Asset Store_, [aquí](https://assetstore.unity.com/packages/2d/gui/classic-fantasy-rpg-ui-kit-193841).
+Los mensajes desde y hacia la API se realizan en el formato JSON, para lo que se cuenta con clases accesorias con la implementación del formato esperado, y su serialización y des-serialización en forma sencilla.
 
-Se optimizó la disposición de los distintos componentes para pantallas con proporción 16:9, pero garantizando su correcto funcionamiento en pantallas 16:10 y 4:3. Todos los elementos del menú principal se encuentran nucleados en la escena "Menu", y son controlados por la calse _MainMenuManager_. Un listado no exhaustivo de las pantallas y componentes disponibles es:
+La clase cuenta con métodos públicos que encapsulan las llamadas a las distintas operaciones, que son lanzadas mediante corrutinas, a modo que lograr que la ejecución sea asincrónica. La lista de operaciones disponibles es:
 
-* Menú principal.
-* Pantalla de _Highscores_.
-* Pantalla de _How to Play_.
-* Pantalla de _Settings_.
-* Pantalla de _About_.
-* Panel de inicio de sesión.
-* Panel de sesión iniciada.
-* Pantalla de registro en FIUBA CloudSync.
-* Pantalla de pedido de recuperación de contraseña.
-* Cuadro de dialogo Alert/Confirm.
+* Chequear disponibilidad de usuario/email.
+* Chequear sesión.
+* Recuperar contraseña.
+* Registrarse.
+* Loguin.
+* Logout.
+* Obtener _highscores_.
+* Obtener perfil.
+* Actualizar perfil.
+* Cambiar contraseña.
+* Cambiar _avatar_.
+* Cerrar cuenta.
+* Guardar _highscore_.
+* Obtener _game progress_.
+* Guardar _game progress_.
 
 ## Clase _APIRequestHandler_
 
