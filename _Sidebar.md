@@ -1,4 +1,7 @@
 # [Home][#]
+## General
+* [Generación de ejecutable][tst]
+* [Esfuerzo de testing][tst]
 ## Diseño Juego
 ### Historia
 * [Escenario][dsg-his-sce]
@@ -15,7 +18,9 @@
 * [Controles][dsg-mec-ctr]
 ### [Modo Desarrollador][dsg-dev]
 ## Diseño Técnico
-### [Interfaz de Usuario][dst-uii]
+### [Interfaz de Usuario]
+* [Aspectos de diseño][dst-uii]
+* [Integración con FIUBA CloudSync][dst-clu]
 ### [Generación Procedural de Contenido (PCG)][dst-pcg]
 * [Simple Random Walk][dst-pcg-srw]
 * [Binary Space Partitioning (BSP)][dst-pcg-bsp]
@@ -23,17 +28,14 @@
 * [Room First][dst-pcg-rmf]
 * [Placement de elementos][dst-pcg-ele]
 ### [Dificultad Adaptativa (DDA)][dst-dda]
-### [Assets][dst-ast]
-* [Gráficos][dst-ast-gfx]
-* [Sound Effects][dst-ast-sfx]
-* [Música][dst-ast-mus]
 ### [Clases][dst-cla]
+* [Assets][dst-ast]
 * [AudioManager][dst-cla-aum]
 * [GameManager][dst-cla-gam]
 * [DungeonGeneratorManager][dst-cla-dge]
-### [Integración con FIUBA CloudSync][dst-clu]
-## Testing
-* [Esfuerzo de testing][tst]
+* [SettingsManager][dst-cla-dge]
+* [SessionManager][dst-cla-dge]
+* [GameProgressManager][dst-cla-dge]
 
 [#]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
 [dsg-his-sce]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-Juego:-Historia-(escenario)
