@@ -45,7 +45,8 @@ public static class GameProgressManager
     private static int nextLevel;
     private static int difficultyLevel;
     private static int goldCollected;
-    // Since PlayerPrefs and the FIUBA CloudSync API store text, we use strings for storing and persisting this property
+    // Since PlayerPrefs and the FIUBA CloudSync API store text, we use strings for storing
+    // and persisting this property
     // Time measurements must be passed to this class' setters as TimeSpan objects
     private static string timeElapsed;
     // Use this to mark if the user beat level 10, at any difficulty level
