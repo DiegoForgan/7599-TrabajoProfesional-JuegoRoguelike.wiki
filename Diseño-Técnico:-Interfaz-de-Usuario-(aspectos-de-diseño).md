@@ -1,5 +1,5 @@
 ## Introducción
-En esta seccion se describirá el objetivo y las particularidades de implementación de la interfaz de usuario del juego y de su clase controladora _MainMenuManager_.
+En esta seccion se describirá las características de diseño e implementación de la interfaz de usuario del juego y de su clase controladora _MainMenuManager_.
 
 ## Diseño
 
