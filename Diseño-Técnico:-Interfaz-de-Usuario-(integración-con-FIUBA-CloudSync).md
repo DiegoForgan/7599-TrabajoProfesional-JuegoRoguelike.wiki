@@ -13,7 +13,7 @@ La clase cuenta con métodos públicos que encapsulan las llamadas a las distint
 * Chequear sesión.
 * Recuperar contraseña.
 * Registrarse.
-* Loguin.
+* Login.
 * Logout.
 * Obtener _highscores_.
 * Obtener perfil.
