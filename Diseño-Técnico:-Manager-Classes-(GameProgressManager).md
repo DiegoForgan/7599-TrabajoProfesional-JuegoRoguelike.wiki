@@ -28,7 +28,7 @@ Se trata de una clase relativamente simple, con cinco tipos de métodos:
 * **Operación de serialización:** devuelve un JSON con el objeto esperado por la API para actualizar o crear un registro de _game progress_ o _highscore_, con el estado actual. En el caso de _game progress_, también puede devolver opcionalmente un estado inicial.
 * **Getters/Setters:**  tienen la funcionalidad esperada para este tipo de métodos.
 
-A continuación mostramos la clase de interés junto con sus atributos y métodos. Para simplificar la lectura, se dejan únicamente las firmas de los métodos y se remueven aquellas anotaciones que son propias del motor _Unity_
+A continuación mostramos la clase de interés junto con sus atributos y métodos. Para simplificar la lectura, se dejan únicamente las firmas de los métodos y se remueven aquellas anotaciones que son propias del motor _Unity_.
 
 ### Vista General a la clase _GameProgressManager_
 ```c#
