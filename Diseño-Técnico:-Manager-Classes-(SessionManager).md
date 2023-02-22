@@ -6,6 +6,7 @@ En esta seccion se describirá el objetivo y las particularidades de implementac
 Las funciones que debe realizar la clase _SessionManager_ son:
 
 * Inicialización, Persistencia y Recuperación de los settings configurados por el usuario mediante el uso de [PlayerPrefs](https://docs.unity3d.com/ScriptReference/PlayerPrefs.html).
+* Mantener el estado de los settings durante la ejecución del juego.
 * Reportar si un setting es válido de aplicar, si se trata de un _cheat_ del _developer mode_.
 
 ## Diseño de la Clase
@@ -112,49 +113,5 @@ public static class SettingsManager
     public static void SetLevelDumpOn();
     // Sets the current value for setting "Show Info ON"
     public static void SetShowInfoOn();
-}
-```
-
-### Método de inicialización
-```c#
-// Reads all settings values from PlayerPrefs
-// If not found, assigns default
-public static void InitializeSettings()
-{
-    soundVolume = PlayerPrefs.GetInt("settings_soundvolume", DEFAULT_SOUND_VOLUME);
-    startingDifficulty = PlayerPrefs.GetInt("settings_startingdif", DEFAULT_STARTING_DIFFICULTY);
-    // Booleans cannot be stored as PlayerPrefs, so ints are used
-    // 0 = false, 1 = true
-    // These inline IFs translate boolean values to ints and viceversa during initialization
-    developerModeOn = (PlayerPrefs.GetInt("settings_developeron", (DEFAULT_DEVELOPER_MODE_ON == true ? 1 : 0)) == 1 ? true : false);
-    useQaServersOn = (PlayerPrefs.GetInt("settings_useqaservon", (DEFAULT_USE_QA_SERVERS_ON == true ? 1 : 0)) == 1 ? true : false);
-    regenerateDungeonOn = (PlayerPrefs.GetInt("settings_redungeonon", (DEFAULT_REGENERATE_DUNGEON_ON == true ? 1 : 0)) == 1 ? true : false);
-    loadNextLevelOn = (PlayerPrefs.GetInt("settings_loadnextlon", (DEFAULT_LOAD_NEXT_LEVEL_ON == true ? 1 : 0)) == 1 ? true : false);
-    killEnemiesOn = (PlayerPrefs.GetInt("settings_killenemion", (DEFAULT_KILL_ENEMIES_ON == true ? 1 : 0)) == 1 ? true : false);
-    infiniteHealthOn = (PlayerPrefs.GetInt("settings_reghealthon", (DEFAULT_INFINITE_HEALTH_ON == true ? 1 : 0)) == 1 ? true : false);
-    infiniteManaOn = (PlayerPrefs.GetInt("settings_regeemanaon", (DEFAULT_INFINITE_MANA_ON == true ? 1 : 0)) == 1 ? true : false);
-    levelDumpOn = (PlayerPrefs.GetInt("settings_leveldumpon", (DEFAULT_LEVEL_DUMP_ON == true ? 1 : 0)) == 1 ? true : false);
-    showInfoOn = (PlayerPrefs.GetInt("settings_showinforon", (DEFAULT_SHOW_INFO_ON == true ? 1 : 0)) == 1 ? true : false);
-}
-```
-
-### Método de persistencia
-```c#
-// Saves all current settings values to PlayerPrefs
-public static void PersistSettings()
-{
-    PlayerPrefs.SetInt("settings_soundvolume", soundVolume);
-    PlayerPrefs.SetInt("settings_startingdif", startingDifficulty);
-    PlayerPrefs.SetInt("settings_developeron", (developerModeOn == true ? 1 : 0));
-    PlayerPrefs.SetInt("settings_useqaservon", (useQaServersOn == true ? 1 : 0));
-    PlayerPrefs.SetInt("settings_redungeonon", (regenerateDungeonOn == true ? 1 : 0));
-    PlayerPrefs.SetInt("settings_loadnextlon", (loadNextLevelOn == true ? 1 : 0));
-    PlayerPrefs.SetInt("settings_killenemion", (killEnemiesOn == true ? 1 : 0));
-    PlayerPrefs.SetInt("settings_reghealthon", (infiniteHealthOn == true ? 1 : 0));
-    PlayerPrefs.SetInt("settings_regeemanaon", (infiniteManaOn == true ? 1 : 0));
-    PlayerPrefs.SetInt("settings_leveldumpon", (levelDumpOn == true ? 1 : 0));
-    PlayerPrefs.SetInt("settings_showinforon", (showInfoOn == true ? 1 : 0));
-
-    PlayerPrefs.Save();
 }
 ```
