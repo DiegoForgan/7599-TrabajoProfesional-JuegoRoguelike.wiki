@@ -47,6 +47,8 @@ Hemos barajado varias soluciones para este caso, y creemos que la mejor opción 
 
 Escencialmente la propuesta consiste en crear una nueva clase para manejar la UI del menú principal, y así acotar responsabilidades y hacer las clases más compactas y claras.
 
+Un comentario final sobre esta clase es que ha sido un desafío importante trabajar con UnityWebRequest. El soporte para verbos que no sean GET es paupérrimo: por ejemplo para hacer un POST, o un DELETE debe llamarse al método que implementa PUT y luego cambiar programáticamente el verbo en la linea siguiente, antes de lanzar el _request_. En el caso de PATCH, debe _hardcodearse_ el verbo, ya que ni siquiera existe en la biblioteca una constante con el nombre del verbo.<br>Por otro lado, los métodos para serializacion y des-serialización no trabajan correctamente con objetos complejos, por lo que debimos descartar esta funcionalidad y usar otra biblioteca, lo que nos hizo perder muchísimo tiempo en trobleshooting y retrabajo.<br>Es nuestra apreciación que esta biblioteca no esta a la altura del resto del motor, y nos genera cierta sorpresa ver un soporte tan pobre para REST, hoy por hoy el estándar para este tipo de APIs.
+
 ### Implementación
 
 A continuación mostramos la clase de interés junto con sus atributos y métodos. Para simplificar la lectura, se dejan únicamente las firmas de los métodos y se remueven aquellas anotaciones que son propias del motor _Unity_.
