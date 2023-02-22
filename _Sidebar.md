@@ -22,13 +22,14 @@
 ### Interfaz de Usuario
 * [Aspectos de diseño][dst-uii]
 * [Integración con FIUBA CloudSync][dst-clu]
-### [Generación Procedural de Contenido (PCG)][dst-pcg]
+### Generación Procedural de Contenido (PCG)
 * [Simple Random Walk][dst-pcg-srw]
 * [Binary Space Partitioning (BSP)][dst-pcg-bsp]
 * [Corridor First][dst-pcg-cof]
 * [Room First][dst-pcg-rmf]
 * [Placement de elementos][dst-pcg-ele]
-### [Dificultad Adaptativa (DDA)][dst-dda]
+### Dificultad Adaptativa (DDA)
+* [Implementación][dst-dda]
 ### Manager classes
 * [AudioManager][dst-cla-aum]
 * [GameManager][dst-cla-gam]
