@@ -30,7 +30,7 @@
 ### [Clases][dst-cla]
 * [AudioManager][dst-cla-aum]
 * [GameManager][dst-cla-gam]
-* [DungeonGenerator][dst-cla-dge]
+* [DungeonGeneratorManager][dst-cla-dge]
 ### [Integración con FIUBA CloudSync][dst-clu]
 ## Testing
 * [Esfuerzo de testing][tst]
