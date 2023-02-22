@@ -24,7 +24,7 @@ Se optimizó la disposición de los distintos componentes para pantallas con pro
 
 ### Responsabilidades/Funciones
 
-Las funciones que debe realizar la clase _MainMenuManager_son:
+Las funciones que debe realizar la clase _MainMenuManager_ son:
 
 * Inicializar el juego:
   * SessionManager.
