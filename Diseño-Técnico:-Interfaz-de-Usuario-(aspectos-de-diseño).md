@@ -34,6 +34,7 @@ Las funciones que debe realizar la clase _MainMenuManager_ son:
 * Actualizar la interactibilidad de los elementos de UI según el estado del juego.
 * Validar los datos ingresados en los distintos formularios.
 * Cargar el _LevelLoader_ al iniciar o continuar una partida.
+* Llamar a las funciones que ejecutan las operaciones sobre la API.
 * Persistir estado al salir del juego.
 
 ### Diseño de la Clase
