@@ -27,91 +27,42 @@ A continuación mostramos la clase de interés junto con sus atributos y método
 ```c#
 using UnityEngine;
 
-// This class has all application settings, and the default values
-public static class SettingsManager
+// This class is used to manage a user's session data (token and username)
+public static class SessionManager
 {
     // Default values
-    // General settings
-    private const int DEFAULT_SOUND_VOLUME = 75;
-    private const int DEFAULT_STARTING_DIFFICULTY = 5;
-    // Developer mode
-    private const bool DEFAULT_DEVELOPER_MODE_ON = true;
-    private const bool DEFAULT_USE_QA_SERVERS_ON = true;
-    private const bool DEFAULT_REGENERATE_DUNGEON_ON = false;
-    private const bool DEFAULT_LOAD_NEXT_LEVEL_ON = false;
-    private const bool DEFAULT_KILL_ENEMIES_ON = false;
-    private const bool DEFAULT_INFINITE_HEALTH_ON = false;
-    private const bool DEFAULT_INFINITE_MANA_ON = false;
-    private const bool DEFAULT_LEVEL_DUMP_ON = false;
-    private const bool DEFAULT_SHOW_INFO_ON = false;
+    private const string DEFAULT_SESSION_TOKEN = "";
+    private const string DEFAULT_SESSION_USERNAME = "";
 
     // Current values
-    // General settings
-    private static int soundVolume;
-    private static int startingDifficulty;
-    // Developer mode
-    private static bool developerModeOn;
-    private static bool useQaServersOn;
-    private static bool regenerateDungeonOn;
-    private static bool loadNextLevelOn;
-    private static bool killEnemiesOn;
-    private static bool infiniteHealthOn;
-    private static bool infiniteManaOn;
-    private static bool levelDumpOn;
-    private static bool showInfoOn;
+    // Session
+    private static string sessionToken;
+    private static string sessionUsername;
 
-    // Reads all settings values from PlayerPrefs
+    // Reads all session values from PlayerPrefs
     // If not found, assigns default
-    public static void InitializeSettings()
-    // Saves all current settings values to PlayerPrefs
-    public static void PersistSettings()
+    public static void InitializeSession();
+    // Saves all current session values to PlayerPrefs
+    public static void PersistSession();
+
+    // Returns if there is a user logged in
+    // Session must be checked against server, as the token may be exired!
+    public static bool IsUserLoggedIn();
+    // Sets session state with opened in session 
+    public static void SetSession();
+    // Sets session state for no user logged in
+    public static void ClearSession();
 
     // Getters
-    // Returns the current value for setting "Sound Volume"
-    public static int GetSoundVolume();
-    // Returns the current value for setting "Starting Difficulty"
-    public static int GetStartingDifficulty();
-    // Returns the current value for setting "Developer Mode ON"
-    public static bool GetDeveloperModeOn();
-    // Returns the current value for setting "Use QA Servers ON"
-    public static bool GetUseQaServersOn();
-    // Returns the current value for setting "Regenerate Dungon ON"
-    public static bool GetRegenerateDungeonOn();
-    // Returns the current value for setting "Load Next Level ON"
-    public static bool GetLoadNextLevelOn();
-    // Returns the current value for setting "Kill Enemies ON"
-    public static bool GetKillEnemiesOn();
-    // Returns the current value for setting "Regenerate Health ON"
-    public static bool GetInfiniteHealthOn();
-    // Returns the current value for setting "Regenerate Mana ON"
-    public static bool GetInfiniteManaOn();
-    // Returns the current value for setting "Level Dump ON"
-    public static bool GetLevelDumpOn();
-    // Returns the current value for setting "Show Info ON"
-    public static bool GetShowInfoOn();
+    // Returns the current value for "Session Token"
+    public static string GetSessionToken();
+    // Returns the current value for setting "Session Username"
+    public static string GetSessionUsername();
 
     // Setters
-    // Sets the current value for setting "Sound Volume"
-    public static void SetSoundVolume();
-    // Sets the current value for setting "Starting Difficulty"
-    public static void SetStartingDifficulty();
-    // Sets the current value for setting "Developer Mode ON"
-    public static void SetDeveloperModeOn();
-    // Sets the current value for setting "Use QA Servers ON"
-    public static void SetUseQaServersOn();
-    // Sets the current value for setting "Regenerate Dungon ON"
-    public static void SetRegenerateDungeonOn();
-    // Sets the current value for setting "Load Next Level ON"
-    public static void SetLoadNextLevelOn();
-    // Sets the current value for setting "Kill Enemies ON"
-    public static void SetKillEnemiesOn();
-    // Sets the current value for setting "Regenerate Health ON"
-    public static void SetInfiniteHealthOn();
-    // Sets the current value for setting "Regenerate Mana ON"
-    public static void SetInfiniteManaOn();
-    // Sets the current value for setting "Level Dump ON"
-    public static void SetLevelDumpOn();
-    // Sets the current value for setting "Show Info ON"
-    public static void SetShowInfoOn();
+    // Sets the current value for "Session Token"
+    public static void SetSessionToken();
+    // Sets the current value for "Session Username"
+    public static void SetSessionUsername();
 }
 ```
