@@ -15,8 +15,8 @@ El build podrá ser generado para sistemas operativos Windows, macOS o Linux.
 2. Abrir **Unity Hub** e iniciar sesión.
 3. Hacer click en Open, y navegar al repositorio. Seleccionar la carpeta `First try rougelike`.
 4. Hacer click en el signo de advertencia:
-  i. Elegir instalar editor, seleccionar la <ins>misma</ins> versión que figura reportada.
-  ii. Agregar a la instalación el paquete "build support" para el sistema operativo deseado.
+  1. Elegir instalar editor, seleccionar la <ins>misma</ins> versión que figura reportada.
+  2. Agregar a la instalación el paquete "build support" para el sistema operativo deseado.
 5. Abrir el proyecto en **Unity Editor**.
 6. Navegar al menú "File -> Build Settings".
 7. Verificar las opciones, y hacer click en "Build"
