@@ -3,7 +3,7 @@ En esta seccion se describirá el objetivo y las particularidades de implementac
 
 ## Responsabilidades/Funciones
 
-Las funciones que debe realizar la clase _GameProgressManager_son:
+Las funciones que debe realizar la clase _GameProgressManager_ son:
 
 * Inicialización, Persistencia y Recuperación del _game progress_ del jugador mediante el uso de [PlayerPrefs](https://docs.unity3d.com/ScriptReference/PlayerPrefs.html).
 * Definición de valores defaults para inicio de partida.
