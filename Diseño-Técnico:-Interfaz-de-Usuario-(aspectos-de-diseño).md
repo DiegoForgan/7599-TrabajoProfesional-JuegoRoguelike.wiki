@@ -43,7 +43,7 @@ En retrospectiva, consideramos que esta clase quedó demasiado compleja, y que p
 
 ### Implementación
 
-A continuación mostramos la clase de interés junto con sus atributos y métodos. Para simplificar la lectura, se dejan únicamente las firmas de los métodos y se remueven aquellas anotaciones que son propias del motor _Unity_
+A continuación mostramos la clase de interés junto con sus atributos y métodos. Para simplificar la lectura, se dejan únicamente las firmas de los métodos y se remueven aquellas anotaciones que son propias del motor _Unity_.
 
 #### Vista General a la clase _MainMenuManager_
 ```c#
