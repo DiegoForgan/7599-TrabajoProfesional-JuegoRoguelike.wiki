@@ -1,6 +1,6 @@
 # [Home][#]
 ## General
-* [Generación de ejecutable][tst]
+* [Generación de ejecutables][tst]
 * [Esfuerzo de testing][tst]
 ## Diseño Juego
 ### Historia
