@@ -34,9 +34,9 @@
 * [AudioManager][dst-cla-aum]
 * [GameManager][dst-cla-gam]
 * [DungeonGeneratorManager][dst-cla-dge]
-* [SettingsManager][dst-cla-dge]
-* [SessionManager][dst-cla-dge]
-* [GameProgressManager][dst-cla-dge]
+* [SettingsManager][dst-cla-set]
+* [SessionManager][dst-cla-ses]
+* [GameProgressManager][dst-cla-gpm]
 
 [#]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki
 [gen-exe]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/General:-Generaci%C3%B3n-de-ejecutables
@@ -65,4 +65,6 @@
 [dst-cla-aum]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Clases-(AudioManager)
 [dst-cla-gam]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Clases-(GameManager)
 [dst-cla-dge]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Clases-(DungeonGeneratorManager)
-
+[dst-cla-set]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Manager-Classes-(SettingsManager)
+[dst-cla-ses]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Manager-Classes-(SettingsManager)
+[dst-cla-gpm]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Manager-Classes-(SettingsManager)
