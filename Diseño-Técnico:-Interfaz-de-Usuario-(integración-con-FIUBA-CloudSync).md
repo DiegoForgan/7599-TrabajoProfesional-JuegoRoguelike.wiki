@@ -33,6 +33,7 @@ Las funciones que debe realizar la clase _APIRequestHandler_ son:
 
 * Definir valores de URL de los servers.
 * Definir valores de paths base y querystring de consultas.
+* Definir valores default para operaciones con la API.
 * Implementar comunicación con la API del servicio FIUBA CloudSync.
 * Actualizar elementos de UI luego de resueltos los request.
 
