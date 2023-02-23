@@ -1,4 +1,4 @@
-Esencialmente, un juego realizado en _Unity_ consiste de un grupo de escenas y scripts. Las escenas agrupan diferentes _game objects_, que pueden ser por ejemplo personajes, imágenes, botones y todo tipo de objetos. Los scripts, en cambio, contienen el código para dar vida a todos estos objetos y lograr que interactuen entre si y con el jugador. Cada escena cuenta con un script propio (más los que se necesite agreagar), y adméas los distintos game objects de la escena pueden tener scripts asociados.
+Esencialmente, un juego realizado en _Unity_ consiste de un grupo de escenas y scripts. Las escenas agrupan diferentes _game objects_, que pueden ser por ejemplo personajes, imágenes, botones y todo tipo de objetos. Los scripts, en cambio, contienen el código para dar vida a todos estos objetos y lograr que interactuen entre si y con el jugador. A cada escena se pueden asociar los scripts que se necesiten agreagar, y adméas los distintos game objects de la escena pueden tener scripts propios.
 
 ### Diseño inicial
 
@@ -25,14 +25,11 @@ La estructura de escenas original se podía representar de la siguiente manera:
 
 ### Refactor
 
-A fin de solucionar  el problema planteado en la sección anterior, se decidió encarar un _refactor_ de la sección correpondiente al juego. De esta forma, todas las escenas del juego (niveles y cinemáticas) fueron nucleadas en una única escena denominada GameLoop. Se agregó en el script asociado a esta escena toda la lógica para poder manejar la secuencia que necesitábamos para lograr generar los niveles y contar la historia del juego. Asimismo, la solución para comunicar las escenas del menú principal y el game loop fue utilizar clases estáticas, como recomienda la documentación de _Unity_. El nivel tutorial fue eliminado del _scope_ al evaluar las funcionalidades a incluir en la versión demo, a principios de 2023, por lo que no está incluido.
+A fin de solucionar  el problema planteado en la sección anterior, se decidió encarar un _refactor_ de la sección correpondiente al juego. De esta forma, todas las escenas del juego (niveles y cinemáticas) fueron nucleadas en una única escena denominada GameLoop. Se agregó en el script principal asociado a esta escena ([GameManager](https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Manager-Classes-(GameManager))) toda la lógica para poder manejar la secuencia que necesitábamos para lograr generar los niveles y contar la historia del juego. Asimismo, la solución para comunicar las escenas del menú principal y el game loop fue utilizar clases estáticas, como recomienda la documentación de _Unity_. El nivel tutorial fue eliminado del _scope_ al evaluar las funcionalidades a incluir en la versión demo, a principios de 2023, por lo que no está incluido.
 
 Las escenas que forman parte del desarrollo final, entonces son:
 
 * **StartScreen**: Es una escena muy simple, a modo de bienvenida, con un background y el título del juego.
 * **Menu**: Muestra el menú principal, se encarga de orquestrar los distintos managers y la conexión con la API de FIUBA CloudSync.
 * **GameLoop**: El juego propiamente dicho, como se describe más arriba.
-
-## La clase _GameLoop_
-
 
