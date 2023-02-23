@@ -24,3 +24,15 @@ La estructura de escenas original se podía representar de la siguiente manera:
 * Story 3 - Ending
 
 ### Refactor
+
+A fin de solucionar  el problema planteado en la sección anterior, se decidió encarar un _refactor_ de la sección correpondiente al juego. De esta forma, todas las escenas del juego (niveles y cinemáticas) fueron nucleadas en una única escena denominada GameLoop. Se agregó en el script asociado a esta escena toda la lógica para poder manejar la secuencia que necesitábamos para lograr generar los niveles y contar la historia del juego. Asimismo, la solución para comunicar las escenas del menú principal y el game loop fue utilizar clases estáticas, como recomienda la documentación de _Unity_. El nivel tutorial fue eliminado del _scope_ al evaluar las funcionalidades a incluir en la versión demo, a principios de 2023, por lo que no está incluido.
+
+Las escenas que forman parte del desarrollo final, entonces son:
+
+* **StartScreen**: Es una escena muy simple, a modo de bienvenida, con un background y el título del juego.
+* **Menu**: Muestra el menú principal, se encarga de orquestrar los distintos managers y la conexión con la API de FIUBA CloudSync.
+* **GameLoop**: El juego propiamente dicho, como se describe más arriba.
+
+## La clase _GameLoop_
+
+
