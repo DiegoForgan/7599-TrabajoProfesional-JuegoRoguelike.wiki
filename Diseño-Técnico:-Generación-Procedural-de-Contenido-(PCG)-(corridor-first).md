@@ -3,6 +3,10 @@ Esta sección explica el funcionamiento, implementacion y tradeoff asociados al 
 
 ## Funcionamiento / Descripción
 Como su nombre lo indica, _CorridorFirst_ ("Pasillos Primero"), es un algoritmo que comienza la creacion de los mapas construyendo los pasillos que van a vincular las distintas habitaciones del mismo.
+Para comenzar, se realiza una pasada similar a la del algoritmo previo _Random Walk_ pero con el objetivo de generar tramos horizontales y verticales que hagan de pasillos. Durante este proceso, se van guardando aquellas posiciones que son candidatas a contener una habitacion, ya sea porque son el final de un pasillo o porque son intersecciones de un pasillo horizontal y otro vertical.
+A traves de un calculo y algunos parámetros parametrizables, se determina la cantidad de habitaciones a crear. Tomando el listado de ubicaciones candidatas a tener habitaciones y el valor previamente mencionado, se comienza a crear cada habitacion. Aquí tomamos la decision de generar las habitaciones con el algoritmo de _Random Walk_ y por lo tanto cada una de ellas tiene forma irregular.
+Finalizada la colocación de habitaciones, se verifica que no queden pasillos sin salida y en ese caso se agregan habitaciones ahi también.
+El proceso termina con la creación de las paredes alrededor de los pisos definidos.
 
 ### Método _CorridorFirstGeneration_
 ``` c#
@@ -27,17 +31,49 @@ private void CorridorFirstGeneration(){
         tilemapVisualizer.PaintWallstiles(wallsPositions);
     }  
 ```
-### Método _GeneraterandomWalkPath_
+### Método _CreateCorridors_
 ``` c#
-  
+private void CreateCorridors(HashSet<Vector2Int> floorPositions, HashSet<Vector2Int> potentialRoomPositions)
+    {
+        Vector2Int currentPosition = startPosition;
+        potentialRoomPositions.Add(currentPosition);
+        
+        for (int i = 0; i < corridorCount; i++)
+        {
+            List<Vector2Int> corridor = GenerateDungeonRandomWalkCorridor(currentPosition, corridorLength);
+            currentPosition = corridor[corridor.Count - 1];
+            potentialRoomPositions.Add(currentPosition);
+            floorPositions.UnionWith(corridor);
+        }
+    }  
+```  
+### Método _CreateRooms_  
+
+``` c#
+private HashSet<Vector2Int> CreateRooms(HashSet<Vector2Int> potentialRoomPositions)
+    {
+        HashSet<Vector2Int> roomPositions = new HashSet<Vector2Int>();
+        int roomsToCreateCount = Mathf.RoundToInt(potentialRoomPositions.Count * roomPercent);
+
+        List<Vector2Int> roomsToCreate = potentialRoomPositions.OrderBy(x => Guid.NewGuid()).Take(roomsToCreateCount).ToList();
+
+        foreach (Vector2Int roomPosition in roomsToCreate)
+        {
+            HashSet<Vector2Int> roomFloor = RunRandomWalk(roomPosition);
+            roomPositions.UnionWith(roomFloor);           
+        }
+
+        return roomPositions;
+    }
 ```
 
 ## Pros y Contras del Algoritmo
 ### Pros
 A continuación listaremos aquellos aspectos que nos resultan positivos de usar este algoritmo:  
 
-* 
+*  Se generan niveles con una separación bastante marcada entre habitaciones y pasillos. 
+*  Los niveles generados permiten al jugador explorar más y dosificar el encuentro con enemigos. Esta es una mejora considerable respecto del _Random Walk_ donde todas las entidades comparten una única gran habitacion.
 
 ### Contras
 Aquí listaremos aquellos aspectos negativos que encontramos al utilizar el algoritmo:
-* 
+* Utilizando el algoritmo sin modificar, los pasillos generados eran de un ancho bastante pequeño haciendo que por momentos el nivel no sea jugable. Tuvimos que atacar este problema interviniendo la etapa de creacion de pasillos.
