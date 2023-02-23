@@ -11,6 +11,8 @@ Para cada una de las iteraciones definidas se va a:
 3. Finalmente se añaden todos los _tiles_ recorridos como "piso" para el mapa final.
 4. Se repite todo hasta terminar las iteraciones.
 
+Esencialmente, se trata de un método de generación basado en un **autómata celular**. 
+
 ## Pros y Contras del Algoritmo
 ### Pros
 A continuación listaremos aquellos aspectos que nos resultan positivos de usar este algoritmo:  
