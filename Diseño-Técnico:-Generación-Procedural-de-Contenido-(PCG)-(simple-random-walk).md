@@ -1,5 +1,5 @@
 ## Introducción  
-Esta seccion pretende explicar una de las estrategias elegidas e implementadas en el trabajo práctico para la generación de contenido, mas precisamente en la generación de los niveles o dungeons.  
+Esta seccion explica una de las estrategias elegidas e implementadas en el trabajo práctico para la generación de contenido, mas precisamente en la generación de los niveles o dungeons.  
 Este es según nuestra consideración, el algoritmo más sencillo que utilizamos para generar mapas.
 
 ## Funcionamiento / Descripción
