@@ -34,14 +34,88 @@ Aquí listaremos aquellos aspectos negativos que encontramos al utilizar el algo
 ## Implementación
 A continuación se exponen los aspectos más relevantes de la implementación realizada.
 
-### Método _X1_
+### Método _CreateRooms_
 ``` c#
+private void CreateRooms()
+    {
+        //1. Generate rooms space by partitioning the total dungeon size
+        List<BoundsInt> roomsList = BinarySpacePartitioning(new BoundsInt((Vector3Int) startPosition,
+         new Vector3Int(dungeonWidth,dungeonHeigth,0)), minRoomWidth, minRoomHeigth);
+        //2. Creation of rooms
+        HashSet<Vector2Int> floor = new HashSet<Vector2Int>();
+        // Room Creation based on a random walk
+        if(randomWalkRooms) floor = CreateRandomWalkRooms(roomsList);
+        // Room creation using square and rectangular shapes
+        else floor = CreateSimpleRooms(roomsList);
+        //3. Gather the center of every room created to generate the corridors beetween them
+        List<Vector2Int> roomCenters = new List<Vector2Int>();
+        ObtainRoomCenters(roomCenters, roomsList);
+        //4. Connect the rooms with corridors
+        HashSet<Vector2Int> corridors = ConnectRooms(roomCenters);
+        floor.UnionWith(corridors);
+        //5. Show results on screen to the player
+        tilemapVisualizer.PaintFloortiles(floor);
+        HashSet<Vector2Int> wallsPositions = WallGenerator.GenerateWalls(floor);
+        tilemapVisualizer.PaintWallstiles(wallsPositions);
+    }
 ```
 
-### Método _X2_
+### Método _BinarySpacePartitioning_
 ``` c#
-```
+private List<BoundsInt> BinarySpacePartitioning(BoundsInt spaceToSplit, int minWidth, int minHeigth)
+    {
+        Queue<BoundsInt> roomsQueue = new Queue<BoundsInt>();
+        List<BoundsInt> roomsList = new List<BoundsInt>();
+        roomsQueue.Enqueue(spaceToSplit);
 
+        while (roomsQueue.Count > 0)
+        {
+            BoundsInt room = roomsQueue.Dequeue();
+            // Checks if the current splitted space has enough space to contain a room
+            if ( room.size.x >= minWidth && room.size.y >= minHeigth){
+                // This is just a simple way to choose randomly beetween a Vertical split or a Horizontal split
+                if (Random.value < 0.5f){
+                    //Prefer splitting Horizontally
+                    if(room.size.y >= (minHeigth * 2)) SplitHorizontally(minHeigth,roomsQueue,room);
+                    else if (room.size.x >= (minRoomWidth * 2)) SplitVertically(minWidth,roomsQueue,room);
+                    else roomsList.Add(room);
+
+                }
+                else{
+                    //Prefer splitting Vertically
+                    if (room.size.x >= (minRoomWidth * 2)) SplitVertically(minWidth,roomsQueue,room);
+                    else if(room.size.y >= (minHeigth * 2)) SplitHorizontally(minHeigth,roomsQueue,room);
+                    else roomsList.Add(room);
+                }    
+            }     
+        }
+
+        return roomsList;
+    }
+```
+### Método _ConnectRooms_
+``` c#
+private HashSet<Vector2Int> ConnectRooms(List<Vector2Int> roomCenters)
+    {
+        HashSet<Vector2Int> corridors = new HashSet<Vector2Int>();
+        // Select a random room to start the process
+        Vector2Int currentRoomCenter = roomCenters[Random.Range(0,roomCenters.Count)];
+        roomCenters.Remove(currentRoomCenter);
+
+        while (roomCenters.Count > 0)
+        {
+            //Get the closest room to the one being considered on this iteration to make the shortest corridor
+            Vector2Int closest = FindClosestRoomCenter(currentRoomCenter ,roomCenters);
+            roomCenters.Remove(closest);
+            // Create the positions of the new corridor thats going to connect both rooms in consideration
+            HashSet<Vector2Int> newCorridor = CreateCorridorBeetweenRooms(currentRoomCenter, closest);
+            currentRoomCenter = closest;
+            corridors.UnionWith(newCorridor);
+        }
+        // Return all the positions where corridors should be placed
+        return corridors;
+    }
+```
 ## Ejemplo de dungeon generado con este algoritmo
 Debajo se presenta un dungeon generado por el juego utilizando este algoritmo. Como se puede apreciar, los niveles tienen una forma uniforme y típicamente relacionable a un calabozo.
 
