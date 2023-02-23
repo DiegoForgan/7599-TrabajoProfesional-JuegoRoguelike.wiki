@@ -67,7 +67,8 @@ A continuación se exponen los aspectos más relevantes de la implementación re
     }
 ```
 
-### Ejemplo de dungeon
+## Ejemplo de dungeon generado con este algoritmo
+Debajo se presenta un dungeon generado por el juego utilizando este algoritmo. Como se puede apreciar, los niveles tienen una forma cavernosa y no uniforme.
 
 ```
                 ██                                                     
