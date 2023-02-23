@@ -4,8 +4,13 @@ Esta sección explica el funcionamiento, implementación y _tradeoffs_ asociados
 ## Funcionamiento / Descripción
 Este algoritmo, como su nombre lo indica _Room First_ ("Habitaciones Primero") va a comenzar la creacion del nivel por las habitaciones en lugar de los pasillos (recordemos que _Corridor First_ adopta la estrategia contraria).
 Para lograr su cometido, este algoritmo implementa una técnica que se llama _Binary Space Partitioning_ <sup>1</sup>_(BSP)_ o en español ("Partición Binaria del Espacio").
-
-
+Su funcionamiento es el que sigue:
+1. Se definen 4 parámetros: el vértice inferior izquierdo del mapa, el vértice superior derecho del mapa, el ancho mínimo que deben tener las habitaciones y el alto mínimo. Los dos primeros valores van a delimitar un rectángulo sobre el cual se trabajará en los pasos siguientes.
+2. Se toma el espacio de trabajo y se verifica que pueda caber una habitacion (esto se sabe por los parametros que tambien se mencionan en el punto anterior).
+3. Se toma una decision al azar entre realizar un "corte" horizontal o vertical del espacio de trabajo para obtener una partición.
+4. Se realiza iterativamente el proceso definido en el punto 2 y 3 hasta llegar a un punto donde no se puede partir mas dado que no entrarian habitaciones del tamaño minimo pedido.
+5. Terminado el punto 4, contamos con la ubicacion de todas las habitaciones que tendrá el mapa. De esta manera podemos optar por cubrir esos espacios usando nuevamente _Random Walk_ o simplemente generar habitaciones de forma rectangular. En nuestro caso particular, adoptamos la segunda opción para tener variedad de niveles.
+6. Se obtiene la ubicación de los centros de cada habitación generada para poder conectarlas mediandte pasillos en los pasos siguientes
 
 ## Pros y Contras del Algoritmo
 ### Pros
