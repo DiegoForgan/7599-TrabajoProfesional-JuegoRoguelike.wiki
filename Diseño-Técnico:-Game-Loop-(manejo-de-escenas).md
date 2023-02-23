@@ -1,4 +1,4 @@
-Esencialmente, un juego realizado en _Unity_ consiste de un grupo de escenas y scripts. Las escenas agrupan diferentes _game objects_, que pueden ser por ejemplo personajes, imágenes, botones y todo tipo de objetos. Los scripts, en cambio, contienen el código para dar vida a todos estos objetos y lograr que interactuen entre si y con el jugador. A cada escena se pueden asociar los scripts que se necesiten agreagar, y además los distintos game objects de la escena pueden tener scripts propios.
+Esencialmente, un juego realizado en _Unity_ consiste de un grupo de escenas y scripts. Las escenas agrupan diferentes _game objects_, que pueden ser por ejemplo personajes, imágenes, botones y todo tipo de objetos. Los scripts, en cambio, contienen el código para dar vida a todos estos objetos y lograr que interactuen entre si y con el jugador. A cada escena se pueden asociar los scripts que se necesiten agreagar, y además los distintos _game objects_ de la escena pueden tener scripts propios.
 
 ### Diseño inicial
 
