@@ -11,21 +11,21 @@ Para cada una de las iteraciones definidas se va a:
 3. Finalmente se añaden todos los _tiles_ recorridos como "piso" para el mapa final.
 4. Se repite todo hasta terminar las iteraciones.
 
-Esencialmente, se trata de un método de generación basado en un **autómata celular**<sup>1</sup>, un modelo computacional discreto. 
+Esencialmente, se trata de un método de generación basado en un **autómata celular**<sup>1</sup>, un modelo computacional discreto. El mayor desafío consiste en elegir un set de reglas adecuado para el autómata, de forma de obtener un resultado aceptable. Existen varios sets de reglas estándar, que se pueden consultar en la bibliografía de la materia<sup>2</sup>.
 
 ## Pros y Contras del Algoritmo
 ### Pros
 A continuación listaremos aquellos aspectos que nos resultan positivos de usar este algoritmo:  
 
-* Es un algoritmo sencillo de entender e implementar
-* Tiene puntos fáciles de mejorar como por ejemplo que no se puedan visitar casillas previamente descubiertas
+* Es un algoritmo sencillo de entender e implementar.
+* Tiene puntos fáciles de mejorar como por ejemplo que no se puedan visitar casillas previamente descubiertas.
 * Es una excelente alternativa para niveles poco poblados ya que el resultado final tiene muchos espacios abiertos. En nuestro caso para los niveles de Jefes es una buena combinación.
-* Puede usarse como generador de habitaciones en lugar de mapas enteros
+* Puede usarse como generador de habitaciones en lugar de mapas enteros.
 
 ### Contras
 Aquí listaremos aquellos aspectos negativos que encontramos al utilizar el algoritmo:
 * Los niveles generados a partir de este algoritmo no son los mejores cuando se quiere desarrollar una experiencia de juego basada en _encontrar la llave y luego la puerta de salida_.
-* Por su forma irregular en los bordes (es poco probable que se tengan paredes rectas por ejemplo) se dificulta mucho utilizar _tilemaps_ complejos o que queden bien. Es dificil generar de forma procedural el dibujado de esquinas y demas.
+* Por su forma irregular en los bordes (es poco probable que se tengan paredes rectas por ejemplo) se dificulta mucho utilizar _tilemaps_. complejos o que queden bien. Es dificil generar de forma procedural el dibujado de esquinas y demas.
 
 ## Implementación
 A continuación se exponen los aspectos más relevantes de la implementación realizada.
@@ -140,4 +140,5 @@ Debajo se presenta un dungeon generado por el juego utilizando este algoritmo. C
 
 ---
 
-<sup>1</sup>Noor Shaker, Julian Togelius, and Mark J. Nelson. ​Procedural Content Generation in Games: A Textbook and an Overview of Current Research​. Springer [2016], Sección 3.4, página 42.
+<sup>1</sup>Noor Shaker, Julian Togelius, and Mark J. Nelson. ​<ins>Procedural Content Generation in Games: A Textbook and an Overview of Current Research​</ins>. Springer [2016]. Sección 3.4, página 42.
+<sup>2</sup>Ciro Gonçalves Plá Da Silva. <ins>Analysis and Development of a Game of the Roguelike Genre</ins>. Universidade Federal Do Rio Grande Do Sul. Instituto de Informatica [2015]. Sección 3.4, página 30.
