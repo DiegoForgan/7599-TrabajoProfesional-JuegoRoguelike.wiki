@@ -66,3 +66,7 @@ A continuación se exponen los aspectos más relevantes de la implementación re
         return path;
     }
 ```
+
+---
+
+<sup>1</sup>Noor Shaker, Julian Togelius, and Mark J. Nelson. ​Procedural Content Generation in Games: A Textbook and an Overview of Current Research​. Springer [2016], Sección 3.4, página 42.
