@@ -2,6 +2,7 @@
 Esta sección explica una de las estrategias elegidas e implementadas en el trabajo práctico para la generación de contenido, más precisamente en la generación de los niveles o dungeons.
 
 ## Funcionamiento / Descripción
+X
 
 ## Pros y Contras del Algoritmo
 ### Pros
