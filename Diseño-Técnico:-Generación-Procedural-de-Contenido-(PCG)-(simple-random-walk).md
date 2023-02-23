@@ -2,7 +2,15 @@
 Esta seccion pretende explicar una de las estrategias elegidas e implementadas en el trabajo práctico para la generación de contenido, mas precisamente en la generación de los niveles o dungeons.  
 Este es según nuestra consideración, el algoritmo más sencillo que utilizamos para generar mapas.
 
+## Funcionamiento / Descripción
+El algoritmo comienza a partir de una posicion inicial (en la implementación _startPosition_), un número de iteraciones (en la implementación _randomWalkParameters.iterations_) y una cantidad de pasos (en la implementacion _randomWalkParameters.walkLength_).  
+Para cada una de las iteraciones definidas se va a:
+1. Definir punto de inicio del recorrido
+2. Para cada paso definido: Elegir un _tile_ al azar dentro de los 4 puntos cardinales (NORTE, SUR, ESTE y OESTE). Esto implica que en cada paso se va a dar hacia arriba, abajo, derecha o izquierda, pudiendo repetirse en cualquier momento un _tile_ ya visitado.
+3. Finalmente se añaden todos los _tiles_ recorridos como "piso" para el mapa final
+4. Se repite todo hasta terminar las iteraciones
 ## Implementación
+
 ### Método _RunRandomWalk_
 ``` c#
     //  This method performs a number of random "walks" defined by the "iterations" parameter and returns the final path.
@@ -39,15 +47,6 @@ Este es según nuestra consideración, el algoritmo más sencillo que utilizamos
         return path;
     }
 ```
-
-## Funcionamiento / Descripción
-El algoritmo comienza a partir de una posicion inicial (en la implementación _startPosition_), un número de iteraciones (en la implementación _randomWalkParameters.iterations_) y una cantidad de pasos (en la implementacion _randomWalkParameters.walkLength_).  
-Para cada una de las iteraciones definidas se va a:
-1. Definir punto de inicio del recorrido
-2. Para cada paso definido: Elegir un _tile_ al azar dentro de los 4 puntos cardinales (NORTE, SUR, ESTE y OESTE). Esto implica que en cada paso se va a dar hacia arriba, abajo, derecha o izquierda, pudiendo repetirse en cualquier momento un _tile_ ya visitado.
-3. Finalmente se añaden todos los _tiles_ recorridos como "piso" para el mapa final
-4. Se repite todo hasta terminar las iteraciones
-
 
 ## Pros y Contras del Algoritmo
 ### Pros
