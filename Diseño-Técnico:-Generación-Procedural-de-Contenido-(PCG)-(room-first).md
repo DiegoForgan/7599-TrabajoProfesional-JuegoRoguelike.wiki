@@ -2,7 +2,7 @@
 Esta sección explica el funcionamiento, implementación y _tradeoffs_ asociados al algoritmo de generación de mapas _RoomFirst_.
 
 ## Funcionamiento / Descripción
-X
+Este algoritmo, como su nombre lo indica _Room First_ ("Habitaciones Primero") va a comenzar la creacion del nivel por las habitaciones en lugar de los pasillos (recordemos que _Corridor First_ adopta la estrategia contraria).
 
 BSP, o partición de espacio<sup>1</sup>.
 
@@ -17,7 +17,7 @@ A continuación listaremos aquellos aspectos que nos resultan positivos de usar 
 ### Contras
 Aquí listaremos aquellos aspectos negativos que encontramos al utilizar el algoritmo:
 
-* X1.
+* Debido a como se configura el algritmo de BSP, todos los mapas serán creados en el primer cuadrante del espacio de trabajo que tenemos en la escena de _Unity_. Esta estrategia de creación es la unica que hace esto.
 * X2.
 
 ## Implementación
