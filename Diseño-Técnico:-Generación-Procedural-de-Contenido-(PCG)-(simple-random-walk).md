@@ -1,11 +1,13 @@
 ## Introducción  
-Esta seccion explica una de las estrategias elegidas e implementadas en el trabajo práctico para la generación de contenido, mas precisamente en la generación de los niveles o dungeons.  
+Esta sección explica una de las estrategias elegidas e implementadas en el trabajo práctico para la generación de contenido, más precisamente en la generación de los niveles o dungeons.
+
 Este es según nuestra consideración, el algoritmo más sencillo que utilizamos para generar mapas.
 
 ## Funcionamiento / Descripción
-El algoritmo comienza a partir de una posicion inicial (en la implementación _startPosition_), un número de iteraciones (en la implementación _randomWalkParameters.iterations_) y una cantidad de pasos (en la implementacion _randomWalkParameters.walkLength_).  
+El algoritmo comienza a partir de una posición inicial (en la implementación _startPosition_), un número de iteraciones (en la implementación _randomWalkParameters.iterations_) y una cantidad de pasos (en la implementacion _randomWalkParameters.walkLength_).  
 
 Para cada una de las iteraciones definidas se va a:
+
 1. Definir punto de inicio del recorrido.
 2. Para cada paso definido: Elegir un _tile_ al azar dentro de los 4 puntos cardinales (NORTE, SUR, ESTE y OESTE). Esto implica que en cada paso se va a dar hacia arriba, abajo, derecha o izquierda, pudiendo repetirse en cualquier momento un _tile_ ya visitado.
 3. Finalmente se añaden todos los _tiles_ recorridos como "piso" para el mapa final.
@@ -31,7 +33,7 @@ A continuación listaremos aquellos aspectos que nos resultan positivos de usar 
 ### Contras
 Aquí listaremos aquellos aspectos negativos que encontramos al utilizar el algoritmo:
 * Los niveles generados a partir de este algoritmo no son los mejores cuando se quiere desarrollar una experiencia de juego basada en _encontrar la llave y luego la puerta de salida_.
-* Por su forma irregular en los bordes (es poco probable que se tengan paredes rectas por ejemplo) se dificulta mucho utilizar _tilemaps_. complejos o que queden bien. Es dificil generar de forma procedural el dibujado de esquinas y demas.
+* Por su forma irregular en los bordes (es poco probable que se tengan paredes rectas por ejemplo) se dificulta mucho utilizar _tilemaps_. complejos o que queden bien. Es difícil generar de forma procedural el dibujado de esquinas y demás.
 
 ## Implementación
 A continuación se exponen los aspectos más relevantes de la implementación realizada.
