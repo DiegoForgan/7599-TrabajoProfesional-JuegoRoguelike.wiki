@@ -7,24 +7,24 @@ Esta sección explica una de las estrategias elegidas e implementadas en el trab
 ### Pros
 A continuación listaremos aquellos aspectos que nos resultan positivos de usar este algoritmo:  
 
-* 1.
-* 2.
-* 3.
+* X1.
+* X2.
+* X3.
 
 ### Contras
 Aquí listaremos aquellos aspectos negativos que encontramos al utilizar el algoritmo:
 
-* 1.
-* 2.
+* X1.
+* X2.
 
 ## Implementación
 A continuación se exponen los aspectos más relevantes de la implementación realizada.
 
-### Método _1_
+### Método _X1_
 ``` c#
 ```
 
-### Método _2_
+### Método _X2_
 ``` c#
 ```
 
