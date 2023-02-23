@@ -1,7 +1,53 @@
 ## Introducción  
-Esta seccion pretende explicar una de las estrategias elegidas e implementadas en el trabajo práctico para la generación de contenido, mas precisamente en la generación de los niveles o dungeons.
+Esta seccion pretende explicar una de las estrategias elegidas e implementadas en el trabajo práctico para la generación de contenido, mas precisamente en la generación de los niveles o dungeons.  
+Este es según nuestra consideración, el algoritmo más sencillo que utilizamos para generar mapas.
 
 ## Implementación
+### Método _RunRandomWalk_
+``` c#
+    //  This method performs a number of random "walks" defined by the "iterations" parameter and returns the final path.
+    protected HashSet<Vector2Int> RunRandomWalk(Vector2Int position)
+    {
+       Vector2Int currentPosition = position;
+       HashSet<Vector2Int> floorPositions = new HashSet<Vector2Int>();
+       for (int i = 0; i < randomWalkParameters.iterations; i++)
+       {
+           HashSet<Vector2Int> path = GenerateRandomWalkPath(currentPosition, randomWalkParameters.walkLength);
+           floorPositions.UnionWith(path);
+           if(randomWalkParameters.startRandomlyEachIteration) currentPosition = floorPositions.ElementAt(Random.Range(0,floorPositions.Count));  
+       }
+       return floorPositions; 
+    }
+```
+### Método _GeneraterandomWalkPath_
+``` c#
+    // This method makes a random "walk" starting at "startPosition" and a "walkLength" amount of steps.
+    // It returns the path that was generated
+    private HashSet<Vector2Int> GenerateRandomWalkPath(Vector2Int startPosition, int walkLength){
+        HashSet<Vector2Int> path = new HashSet<Vector2Int>();
+        
+        path.Add(startPosition);
+        Vector2Int previousPosition = startPosition;
 
+        for (int i = 0; i < walkLength; i++)
+        {
+            Vector2Int newPosition = previousPosition + Direction2D.GetRandomCardinalDirection();
+            path.Add(newPosition);
+            previousPosition = newPosition;
+        }
+
+        return path;
+    }
+```
 
 ## Funcionamiento / Descripción
+El algoritmo comienza a partir de una posicion inicial que en la implementación vemos con el nombre de _startPosition_. A partir de esta coordenada de entrada y de una longitud de iteraciones, se ejecutan repetidas veces, distintas trayectorias partiendo del _startPosition_
+
+## Pros y Contras del Algoritmo
+### Pros
+A continuación listaremos aquellos aspectos que nos resultan positivos de usar este algoritmo:
+* Es un algoritmo sencillo de entender e implementar
+
+### Contras
+Aquí listaremos aquellos aspectos negativos que encontramos al utilizar el algoritmo:
+* Los niveles generados a partir de este algoritmo no son los mejores cuando se quiere desarrollar una experiencia de juego basada en _encontrar la llave y luego la puerta de salida_.
