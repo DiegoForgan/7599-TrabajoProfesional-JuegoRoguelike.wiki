@@ -13,6 +13,8 @@ Para cada una de las iteraciones definidas se va a:
 
 Esencialmente, se trata de un método de generación basado en un **autómata celular**<sup>1</sup>, un modelo computacional discreto. El mayor desafío consiste en elegir un set de reglas adecuado para el autómata, de forma de obtener un resultado aceptable. Existen varios sets de reglas estándar, que se pueden consultar en la bibliografía de la materia<sup>2</sup>.
 
+<p align="center">Ejemplo de autómata celular<sup>3</sup></p>
+
 ## Pros y Contras del Algoritmo
 ### Pros
 A continuación listaremos aquellos aspectos que nos resultan positivos de usar este algoritmo:  
@@ -140,5 +142,5 @@ Debajo se presenta un dungeon generado por el juego utilizando este algoritmo. C
 
 ---
 
-<sup>1</sup>Noor Shaker, Julian Togelius, and Mark J. Nelson. ​<ins>Procedural Content Generation in Games: A Textbook and an Overview of Current Research​</ins>. Springer [2016]. Sección 3.4, página 42.  
-<sup>2</sup>Ciro Gonçalves Plá Da Silva. <ins>Analysis and Development of a Game of the Roguelike Genre</ins>. Universidade Federal Do Rio Grande Do Sul. Instituto de Informatica [2015]. Sección 3.4, página 30.
+<sup>1</sup><sup>3</sup> Noor Shaker, Julian Togelius, and Mark J. Nelson. ​<ins>Procedural Content Generation in Games: A Textbook and an Overview of Current Research​</ins>. Springer [2016]. Sección 3.4, página 42.  
+<sup>2</sup> Ciro Gonçalves Plá Da Silva. <ins>Analysis and Development of a Game of the Roguelike Genre</ins>. Universidade Federal Do Rio Grande Do Sul. Instituto de Informatica [2015]. Sección 3.4, página 30.
