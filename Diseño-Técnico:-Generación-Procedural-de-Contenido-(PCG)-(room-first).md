@@ -4,6 +4,8 @@ Esta sección explica el funcionamiento, implementación y _tradeoffs_ asociados
 ## Funcionamiento / Descripción
 X
 
+BSP, o partición de espacio<sup>1</sup>.
+
 ## Pros y Contras del Algoritmo
 ### Pros
 A continuación listaremos aquellos aspectos que nos resultan positivos de usar este algoritmo:  
@@ -105,5 +107,4 @@ Debajo se presenta un dungeon generado por el juego utilizando este algoritmo. C
 
 ---
 
-<sup>1</sup> Noor Shaker, Julian Togelius, and Mark J. Nelson. ​<ins>Procedural Content Generation in Games: A Textbook and an Overview of Current Research​</ins>. Springer [2016]. Sección X.X, página XX.  
-<sup>2</sup> Ciro Gonçalves Plá Da Silva. <ins>Analysis and Development of a Game of the Roguelike Genre</ins>. Universidade Federal Do Rio Grande Do Sul. Instituto de Informatica [2015]. Sección X.X, página XX.
+<sup>1</sup> Noor Shaker, Julian Togelius, and Mark J. Nelson. ​<ins>Procedural Content Generation in Games: A Textbook and an Overview of Current Research​</ins>. Springer [2016]. Sección 3.2, página 33.
