@@ -11,6 +11,11 @@ Su funcionamiento es el que sigue:
 4. Se realiza iterativamente el proceso definido en el punto 2 y 3 hasta llegar a un punto donde no se puede partir mas dado que no entrarian habitaciones del tamaño minimo pedido.
 5. Terminado el punto 4, contamos con la ubicacion de todas las habitaciones que tendrá el mapa. De esta manera podemos optar por cubrir esos espacios usando nuevamente _Random Walk_ o simplemente generar habitaciones de forma rectangular. En nuestro caso particular, adoptamos la segunda opción para tener variedad de niveles.
 6. Se obtiene la ubicación de los centros de cada habitación generada para poder conectarlas mediandte pasillos en los pasos siguientes
+7. Se colocan todas estas ubicaciones en un _HashSet_ y se elige una posicion al azar.
+8. Se quita la ubicacion elegida y se busca el centro más cercano a este.
+9. Se unen ambos centros mediante un pasillo
+10. Se repite el proceso desde el punto 8 al 9 hasta que no queden mas centros de habitaciones por considerar
+11. Se termina colocando las paredes
 
 ## Pros y Contras del Algoritmo
 ### Pros
