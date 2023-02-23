@@ -1,5 +1,5 @@
 ## Introducción  
-Esta sección explica una de las estrategias elegidas e implementadas en el trabajo práctico para la generación de contenido, más precisamente en la generación de los niveles o dungeons.
+Esta sección explica el funcionamiento, implementación y _tradeoffs_ asociados al algoritmo de generación de mapas _RoomFirst_.
 
 ## Funcionamiento / Descripción
 X
