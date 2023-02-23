@@ -61,3 +61,4 @@ A continuación listaremos aquellos aspectos que nos resultan positivos de usar 
 ### Contras
 Aquí listaremos aquellos aspectos negativos que encontramos al utilizar el algoritmo:
 * Los niveles generados a partir de este algoritmo no son los mejores cuando se quiere desarrollar una experiencia de juego basada en _encontrar la llave y luego la puerta de salida_.
+* Por su forma irregular en los bordes (es poco probable que se tengan paredes rectas por ejemplo) se dificulta mucho utilizar _tilemaps_ complejos o que queden bien. Es dificil generar de forma procedural el dibujado de esquinas y demas.
