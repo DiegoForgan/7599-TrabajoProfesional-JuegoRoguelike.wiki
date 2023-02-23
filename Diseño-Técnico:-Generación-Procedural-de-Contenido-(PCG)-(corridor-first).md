@@ -1,5 +1,5 @@
 ## Introducción  
-Esta sección explica el funcionamiento, implementacion y tradeoff asociados al algoritmo de generación de mapas _CorridorFirst_.
+Esta sección explica el funcionamiento, implementacion y _tradeoffs_ asociados al algoritmo de generación de mapas _CorridorFirst_.
 
 ## Funcionamiento / Descripción
 Como su nombre lo indica, _CorridorFirst_ ("Pasillos Primero"), es un algoritmo que comienza la creacion de los mapas construyendo los pasillos que van a vincular las distintas habitaciones del mismo.
