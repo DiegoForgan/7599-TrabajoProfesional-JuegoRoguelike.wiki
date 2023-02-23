@@ -41,12 +41,22 @@ Este es según nuestra consideración, el algoritmo más sencillo que utilizamos
 ```
 
 ## Funcionamiento / Descripción
-El algoritmo comienza a partir de una posicion inicial (en la implementación _startPosition_), un numero de iteraciones (en la implementación _randomWalkParameters.iterations_) y una cantidad de pasos (en la implementacion _randomWalkParameters.walkLength_)
+El algoritmo comienza a partir de una posicion inicial (en la implementación _startPosition_), un número de iteraciones (en la implementación _randomWalkParameters.iterations_) y una cantidad de pasos (en la implementacion _randomWalkParameters.walkLength_).  
+Para cada una de las iteraciones definidas se va a:
+1. Definir punto de inicio del recorrido
+2. Para cada paso definido: Elegir un _tile_ al azar dentro de los 4 puntos cardinales (NORTE, SUR, ESTE y OESTE). Esto implica que en cada paso se va a dar hacia arriba, abajo, derecha o izquierda, pudiendo repetirse en cualquier momento un _tile_ ya visitado.
+3. Finalmente se añaden todos los _tiles_ recorridos como "piso" para el mapa final
+4. Se repite todo hasta terminar las iteraciones
+
 
 ## Pros y Contras del Algoritmo
 ### Pros
-A continuación listaremos aquellos aspectos que nos resultan positivos de usar este algoritmo:
+A continuación listaremos aquellos aspectos que nos resultan positivos de usar este algoritmo:  
+
 * Es un algoritmo sencillo de entender e implementar
+* Tiene puntos fáciles de mejorar como por ejemplo que no se puedan visitar casillas previamente descubiertas
+* Es una excelente alternativa para niveles poco poblados ya que el resultado final tiene muchos espacios abiertos. En nuestro caso para los niveles de Jefes es una buena combinación.
+* Puede usarse como generador de habitaciones en lugar de mapas enteros
 
 ### Contras
 Aquí listaremos aquellos aspectos negativos que encontramos al utilizar el algoritmo:
