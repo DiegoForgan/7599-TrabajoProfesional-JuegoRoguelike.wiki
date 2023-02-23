@@ -18,7 +18,7 @@ Esencialmente, se trata de un método de generación basado en un **autómata ce
 <p align="center">
   <img width="256" src="https://raw.githubusercontent.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/develop/Docs/cellular.automata.png" alt="Autómata celular"/>
   <br />
-  Ejemplo de autómata celular<sup>3</sup>
+  <i>Figura 1</i> - Ejemplo de autómata celular<sup>3</sup>
 </p>
 
 ## Pros y Contras del Algoritmo
