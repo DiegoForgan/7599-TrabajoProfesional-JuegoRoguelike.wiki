@@ -118,6 +118,7 @@ private HashSet<Vector2Int> ConnectRooms(List<Vector2Int> roomCenters)
 ```
 ## Ejemplo de dungeon generado con este algoritmo
 Debajo se presenta un dungeon generado por el juego utilizando este algoritmo. Como se puede apreciar, los niveles tienen una forma uniforme y típicamente relacionable a un calabozo.
+_NOTA_: Por motivos de _gameplay_ hubo que hacer los pasillos mas anchos y por ese motivo puede perderse un poco la "forma" de los pasillos y habitaciones pero no deja de ser eso.
 
 ```
                      █████████    ██████████████    ██████████      
