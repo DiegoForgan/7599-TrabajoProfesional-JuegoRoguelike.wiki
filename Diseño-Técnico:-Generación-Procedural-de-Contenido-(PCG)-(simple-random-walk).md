@@ -41,7 +41,7 @@ Este es según nuestra consideración, el algoritmo más sencillo que utilizamos
 ```
 
 ## Funcionamiento / Descripción
-El algoritmo comienza a partir de una posicion inicial que en la implementación vemos con el nombre de _startPosition_. A partir de esta coordenada de entrada y de una longitud de iteraciones, se ejecutan repetidas veces, distintas trayectorias partiendo del _startPosition_
+El algoritmo comienza a partir de una posicion inicial (en la implementación _startPosition_), un numero de iteraciones (en la implementación _randomWalkParameters.iterations_) y una cantidad de pasos (en la implementacion _randomWalkParameters.walkLength_)
 
 ## Pros y Contras del Algoritmo
 ### Pros
