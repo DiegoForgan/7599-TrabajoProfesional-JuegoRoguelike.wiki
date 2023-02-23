@@ -6,10 +6,10 @@ Este es según nuestra consideración, el algoritmo más sencillo que utilizamos
 El algoritmo comienza a partir de una posicion inicial (en la implementación _startPosition_), un número de iteraciones (en la implementación _randomWalkParameters.iterations_) y una cantidad de pasos (en la implementacion _randomWalkParameters.walkLength_).  
 
 Para cada una de las iteraciones definidas se va a:
-1. Definir punto de inicio del recorrido
+1. Definir punto de inicio del recorrido.
 2. Para cada paso definido: Elegir un _tile_ al azar dentro de los 4 puntos cardinales (NORTE, SUR, ESTE y OESTE). Esto implica que en cada paso se va a dar hacia arriba, abajo, derecha o izquierda, pudiendo repetirse en cualquier momento un _tile_ ya visitado.
-3. Finalmente se añaden todos los _tiles_ recorridos como "piso" para el mapa final
-4. Se repite todo hasta terminar las iteraciones
+3. Finalmente se añaden todos los _tiles_ recorridos como "piso" para el mapa final.
+4. Se repite todo hasta terminar las iteraciones.
 
 ## Pros y Contras del Algoritmo
 ### Pros
@@ -26,6 +26,8 @@ Aquí listaremos aquellos aspectos negativos que encontramos al utilizar el algo
 * Por su forma irregular en los bordes (es poco probable que se tengan paredes rectas por ejemplo) se dificulta mucho utilizar _tilemaps_ complejos o que queden bien. Es dificil generar de forma procedural el dibujado de esquinas y demas.
 
 ## Implementación
+A continuación se exponen los aspectos más relevantes de la implementación realizada.
+
 ### Método _RunRandomWalk_
 ``` c#
     //  This method performs a number of random "walks" defined by the "iterations" parameter and returns the final path.
