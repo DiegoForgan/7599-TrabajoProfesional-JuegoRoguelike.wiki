@@ -142,5 +142,5 @@ Debajo se presenta un dungeon generado por el juego utilizando este algoritmo. C
 
 ---
 
-<sup>1, 3</sup> Noor Shaker, Julian Togelius, and Mark J. Nelson. ​<ins>Procedural Content Generation in Games: A Textbook and an Overview of Current Research​</ins>. Springer [2016]. Sección 3.4, página 42.  
+<sup>1,3</sup> Noor Shaker, Julian Togelius, and Mark J. Nelson. ​<ins>Procedural Content Generation in Games: A Textbook and an Overview of Current Research​</ins>. Springer [2016]. Sección 3.4, página 42.  
 <sup>2</sup> Ciro Gonçalves Plá Da Silva. <ins>Analysis and Development of a Game of the Roguelike Genre</ins>. Universidade Federal Do Rio Grande Do Sul. Instituto de Informatica [2015]. Sección 3.4, página 30.
