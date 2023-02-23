@@ -24,7 +24,6 @@
 * [Integración con FIUBA CloudSync][dst-ui-clu]
 ### Generación Procedural de Contenido (PCG)
 * [Simple Random Walk][dst-pcg-srw]
-* [Binary Space Partitioning (BSP)][dst-pcg-bsp]
 * [Corridor First][dst-pcg-cof]
 * [Room First][dst-pcg-rmf]
 * [Placement de elementos][dst-pcg-ele]
@@ -58,7 +57,6 @@
 [dst-ui-adi]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Interfaz-de-Usuario-(aspectos-de-dise%C3%B1o)
 [dst-ui-clu]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Interfaz-de-Usuario-(integraci%C3%B3n-con-FIUBA-CloudSync)
 [dst-pcg-srw]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Generaci%C3%B3n-Procedural-de-Contenido-(PCG)-(simple-random-walk)
-[dst-pcg-bsp]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Generaci%C3%B3n-Procedural-de-Contenido-(PCG)-(binary-space-partitioning)
 [dst-pcg-cof]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Generaci%C3%B3n-Procedural-de-Contenido-(PCG)-(corridor-first)
 [dst-pcg-rmf]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Generaci%C3%B3n-Procedural-de-Contenido-(PCG)-(room-first)
 [dst-pcg-ele]: https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Generaci%C3%B3n-Procedural-de-Contenido-(PCG)-(placement-de-elementos)
