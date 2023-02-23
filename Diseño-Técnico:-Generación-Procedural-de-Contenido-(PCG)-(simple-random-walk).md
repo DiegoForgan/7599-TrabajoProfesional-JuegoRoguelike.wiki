@@ -13,6 +13,8 @@ Para cada una de las iteraciones definidas se va a:
 
 Esencialmente, se trata de un método de generación basado en un **autómata celular**<sup>1</sup>, un modelo computacional discreto. El mayor desafío consiste en elegir un set de reglas adecuado para el autómata, de forma de obtener un resultado aceptable. Existen varios sets de reglas estándar, que se pueden consultar en la bibliografía de la materia<sup>2</sup>.
 
+![alt text](
+https://raw.githubusercontent.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/develop/Docs/cellular.automata.png "Autómata celular")
 <p align="center">Ejemplo de autómata celular<sup>3</sup></p>
 
 ## Pros y Contras del Algoritmo
