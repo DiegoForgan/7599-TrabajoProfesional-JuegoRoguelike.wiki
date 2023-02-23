@@ -9,8 +9,22 @@ Para cada una de las iteraciones definidas se va a:
 2. Para cada paso definido: Elegir un _tile_ al azar dentro de los 4 puntos cardinales (NORTE, SUR, ESTE y OESTE). Esto implica que en cada paso se va a dar hacia arriba, abajo, derecha o izquierda, pudiendo repetirse en cualquier momento un _tile_ ya visitado.
 3. Finalmente se añaden todos los _tiles_ recorridos como "piso" para el mapa final
 4. Se repite todo hasta terminar las iteraciones
-## Implementación
 
+## Pros y Contras del Algoritmo
+### Pros
+A continuación listaremos aquellos aspectos que nos resultan positivos de usar este algoritmo:  
+
+* Es un algoritmo sencillo de entender e implementar
+* Tiene puntos fáciles de mejorar como por ejemplo que no se puedan visitar casillas previamente descubiertas
+* Es una excelente alternativa para niveles poco poblados ya que el resultado final tiene muchos espacios abiertos. En nuestro caso para los niveles de Jefes es una buena combinación.
+* Puede usarse como generador de habitaciones en lugar de mapas enteros
+
+### Contras
+Aquí listaremos aquellos aspectos negativos que encontramos al utilizar el algoritmo:
+* Los niveles generados a partir de este algoritmo no son los mejores cuando se quiere desarrollar una experiencia de juego basada en _encontrar la llave y luego la puerta de salida_.
+* Por su forma irregular en los bordes (es poco probable que se tengan paredes rectas por ejemplo) se dificulta mucho utilizar _tilemaps_ complejos o que queden bien. Es dificil generar de forma procedural el dibujado de esquinas y demas.
+
+## Implementación
 ### Método _RunRandomWalk_
 ``` c#
     //  This method performs a number of random "walks" defined by the "iterations" parameter and returns the final path.
@@ -47,17 +61,3 @@ Para cada una de las iteraciones definidas se va a:
         return path;
     }
 ```
-
-## Pros y Contras del Algoritmo
-### Pros
-A continuación listaremos aquellos aspectos que nos resultan positivos de usar este algoritmo:  
-
-* Es un algoritmo sencillo de entender e implementar
-* Tiene puntos fáciles de mejorar como por ejemplo que no se puedan visitar casillas previamente descubiertas
-* Es una excelente alternativa para niveles poco poblados ya que el resultado final tiene muchos espacios abiertos. En nuestro caso para los niveles de Jefes es una buena combinación.
-* Puede usarse como generador de habitaciones en lugar de mapas enteros
-
-### Contras
-Aquí listaremos aquellos aspectos negativos que encontramos al utilizar el algoritmo:
-* Los niveles generados a partir de este algoritmo no son los mejores cuando se quiere desarrollar una experiencia de juego basada en _encontrar la llave y luego la puerta de salida_.
-* Por su forma irregular en los bordes (es poco probable que se tengan paredes rectas por ejemplo) se dificulta mucho utilizar _tilemaps_ complejos o que queden bien. Es dificil generar de forma procedural el dibujado de esquinas y demas.
