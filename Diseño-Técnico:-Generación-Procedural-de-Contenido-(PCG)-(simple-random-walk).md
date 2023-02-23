@@ -11,7 +11,7 @@ Para cada una de las iteraciones definidas se va a:
 3. Finalmente se añaden todos los _tiles_ recorridos como "piso" para el mapa final.
 4. Se repite todo hasta terminar las iteraciones.
 
-Esencialmente, se trata de un método de generación basado en un **autómata celular**. 
+Esencialmente, se trata de un método de generación basado en un **autómata celular**<sup>1</sup>, un modelo computacional discreto. 
 
 ## Pros y Contras del Algoritmo
 ### Pros
