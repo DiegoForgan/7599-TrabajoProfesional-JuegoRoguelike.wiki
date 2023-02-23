@@ -4,6 +4,7 @@ Este es según nuestra consideración, el algoritmo más sencillo que utilizamos
 
 ## Funcionamiento / Descripción
 El algoritmo comienza a partir de una posicion inicial (en la implementación _startPosition_), un número de iteraciones (en la implementación _randomWalkParameters.iterations_) y una cantidad de pasos (en la implementacion _randomWalkParameters.walkLength_).  
+
 Para cada una de las iteraciones definidas se va a:
 1. Definir punto de inicio del recorrido
 2. Para cada paso definido: Elegir un _tile_ al azar dentro de los 4 puntos cardinales (NORTE, SUR, ESTE y OESTE). Esto implica que en cada paso se va a dar hacia arriba, abajo, derecha o izquierda, pudiendo repetirse en cualquier momento un _tile_ ya visitado.
