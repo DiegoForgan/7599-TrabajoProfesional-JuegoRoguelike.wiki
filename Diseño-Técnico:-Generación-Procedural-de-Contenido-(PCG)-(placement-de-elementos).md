@@ -8,5 +8,25 @@ Desde el punto de diseño de clases, se decidió implementar una clase abstracta
 
 ## Implementación  
 De la clase _Spawner_, heredan otras dos clases llamadas _EnemySpawner_ e _ItemSpawner_ que se encargan de posicionar a los enemigos y a los items respectivamente. En ambos casos, vamos a tener dos métodos fundamentales:
-* _spawnPrefabsOnDungeonByBoost_: Genera una cantidad al azar de elementos en el nivel que se creó. El intervalo al azar sobre el cual se decide la cantidad de elementos depende del   
+* _spawnPrefabsOnDungeonByBoost_: Genera una cantidad al azar de elementos en el nivel que se creó. El intervalo al azar sobre el cual se decide la cantidad de elementos depende del nivel de dificultad en el que se desarrolla el juego.  
+``` c#
+protected void spawnPrefabsOnDungeonByBoost(Dungeon dungeon, int difficultyLevel, GameObject prefab, int boostValue)
+    {
+        int amountToSpawnBasedOnDifficulty = prefab.CompareTag("enemy") ? getRandomSpawnNumberForEnemies(difficultyLevel, boostValue) : getRandomSpawnNumberBasedOnDifficulty(difficultyLevel, boostValue);
+        for (int i = 0; i < amountToSpawnBasedOnDifficulty; i++)
+        {
+            spawnPrefabOnRandomPosition(dungeon, prefab);
+        }
+    }
+```  
+
 * _spawnPrefabsOnDungeonByAmount_: Genera una cantidad finita y previamente definida de elementos. Se utiliza mas que nada para elementos que no deben verse afectados por la dificultad del juego, por ejemplo las llaves que son 1 sola para cada nivel con puerta o los jefes que cumplen la misma condicion para sus respectivos niveles.
+``` c#
+protected void spawnPrefabsOnDungeonByAmount(Dungeon dungeon, GameObject prefab, int amountToSpawn)
+    {
+        for (int i = 0; i < amountToSpawn; i++)
+        {
+            spawnPrefabOnRandomPosition(dungeon, prefab);
+        }
+    }
+```
