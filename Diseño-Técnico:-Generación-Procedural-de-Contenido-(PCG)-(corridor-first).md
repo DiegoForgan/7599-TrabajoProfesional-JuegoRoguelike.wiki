@@ -14,6 +14,8 @@ Los pasos realizados por esta estrategia son:
 6. Se agregan habitaciones en los pasillos sin salida encontrados en el punto anterior.
 6. El proceso termina con la creación de las paredes alrededor de los pisos definidos.
 
+Este método está basado en una combinación del algoritmo de la **caminata del borracho**<sup>1</sup> para la generación de los pasillos y [_Random Walk_](https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/wiki/Dise%C3%B1o-T%C3%A9cnico:-Generaci%C3%B3n-Procedural-de-Contenido-(PCG)-(simple-random-walk)) para las habitaciones.
+
 ## Pros y Contras del Algoritmo
 ### Pros
 A continuación listaremos aquellos aspectos que nos resultan positivos de usar este algoritmo:  
@@ -187,4 +189,4 @@ Debajo se presenta un dungeon generado por el juego utilizando este algoritmo. C
 
 ---
 
-<sup>1</sup> Monaghan, Zina. Comparing Procedural Content Generation Algorithms for Creating Levels in Video Games. M.Sc in Computing (Advanced Software Development). Technological University Dublin [2019]. Sección 3.1.2.2 Drunkard’s Walk (DW), página 21.
+<sup>1</sup> Monaghan, Zina. <ins>Comparing Procedural Content Generation Algorithms for Creating Levels in Video Games.</ins> M.Sc in Computing (Advanced Software Development). Technological University Dublin [2019]. Sección 3.1.2.2, página 21.
