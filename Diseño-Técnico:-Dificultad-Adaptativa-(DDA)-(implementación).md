@@ -33,7 +33,7 @@ Por ese motivo, elegimos utilizar los siguientes aspectos para manejar la dificu
 * Cantidad de ítems presentes en el mapa.
 
 ### Sistema Hamlet
-X
+Para lograr el cometido de variar la dificultad, hemos utilizado una interpretación propia del **Sistema Hamlet**<sup>2</sup>.
 
 <p align="center">
   <img width="512" src="https://raw.githubusercontent.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/develop/Docs/dda.game.states.png" alt="Autómata celular"/>
