@@ -46,7 +46,7 @@ Desde el punto de vista del jugador, cada nivel del juego se puede representar c
 
 En versiones más avanzadas de este tipo de implementaciones, el juego puede alterar la "oferta" en tiempo real, en base al estado actual y los parámetros han sido configurados para ser monitoreados. 
 
-Este tipo de sistemas es muy difícil de _tunear_, como ya hemos mencionado en otras secciones, y se requeriría de un largo proceso iterativo con jugadores experimentados para lograrlo, sobre todo al aumentar la cantidad de parámetros a modificar y monitorear.
+como ya hemos mencionado en otras secciones, este tipo de sistemas es muy difícil de _tunear_, y se requeriría de un largo proceso iterativo con jugadores experimentados para lograrlo, sobre todo al aumentar la cantidad de parámetros a modificar y monitorear.
 
 ## Estrategias
 Describimos a continuación las distintas estrategias utilizadas para graduar la dificultad:  
