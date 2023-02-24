@@ -36,9 +36,9 @@ Por ese motivo, elegimos utilizar los siguientes aspectos para manejar la dificu
 X
 
 <p align="center">
-  <img width="400" src="https://raw.githubusercontent.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/develop/Docs/dda.game.states.png" alt="Autómata celular"/>
+  <img width="512" src="https://raw.githubusercontent.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/develop/Docs/dda.game.states.png" alt="Autómata celular"/>
   <br />
-  <i>Figura 1</i> - Diagrama de estados del jugador durante el _gameplay_<sup>3</sup>
+  <i>Figura 2</i> - Diagrama de estados del jugador durante el <i>gameplay</i><sup>3</sup>
 </p>
 
 ## Estrategias
