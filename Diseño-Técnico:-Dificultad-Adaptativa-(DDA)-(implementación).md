@@ -4,7 +4,7 @@ La dificultad de un juego es un factor fundamental del mismo. Esto es asi ya que
 Por ese motivo, nuestro acercamiento fue pensar a la dificultad como un concepto que se pueda adaptar a las necesidades de desafio de cada persona y en esta sección se plasman las evidencias de ello.
 
 <p align="center">
-  <img width="512" src="https://raw.githubusercontent.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/develop/Docs/dda.flow.channel.png" alt="Autómata celular"/>
+  <img width="400" src="https://raw.githubusercontent.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/develop/Docs/dda.flow.channel.png" alt="Autómata celular"/>
   <br />
   <i>Figura 1</i> - Concepto de flujo de dificultad<sup>1</sup>
 </p>
@@ -12,41 +12,45 @@ Por ese motivo, nuestro acercamiento fue pensar a la dificultad como un concepto
 Podemos decir que existe un "flujo" entre estos dos estados, en los que el juego debe intentar permanecer, en términos de dificultad.
 
 ## Puntos Sensibles
-En _Escape From Nodnol_ tenemos algunos puntos fundamentales que podemos manipular para aumentar o disminuir la dificultad asociada al juego. Fueron estos puntos los que tuvimos que tomar en cuenta a la hora de implmementar mecánicas para hacer mas fácil o dificil el recorrido por los niveles.  
+En _Escape From Nodnol_ tenemos algunos puntos fundamentales que podemos manipular para aumentar o disminuir la dificultad asociada al juego. Fueron estos puntos los que tuvimos que tomar en cuenta a la hora de implementar mecánicas para hacer más fácil o difícil el recorrido por los niveles.
+
 Algunos puntos sensibles en el sentido previamente explicado son:
 
-* Cantidad de enemigos en el mapa
-* Tipo de enemigos a instanciar
-* Stats de los enemigos (cuanto daño hacen, su velocidad, su cadendia de ataque, etc.)
-* Tamaño de los niveles
-* Cantidad de items presentes en el mapa
-* Beneficio otorgado por los items (cuanto curan, cuanta mana otorga, etc.)  
+* Cantidad de enemigos en el mapa.
+* Tipo de enemigos a instanciar.
+* Stats de los enemigos (cuanto daño hacen, su velocidad, su cadencia de ataque, etc.).
+* Tamaño de los niveles.
+* Cantidad de ítems presentes en el mapa.
+* Beneficio otorgado por los ítems (cuanto curan, cuánta mana otorga, etc.).
 
 ## Puntos Considerados
-Si bien todos los puntos anteriormente descritos influyen directamente en la dificultad y la experiencia de juego, se tomó la decision de implementar sistemas adaptativos para algunos de ellos. Esta decision viene aparejada fundamentalmente de la dificultad (valga la redundancia) de generar un óptimo nivel de desafio para el jugador.  
-Hay factores como las stats de los enemigos que nos dimos cuenta rápidamente que pueden desbalancear por completo el juego y deberian ser modificados una vez que el resto del diseño se asiente.
+Si bien todos los puntos anteriormente descritos influyen directamente en la dificultad y la experiencia de juego, se tomó la decisión de implementar sistemas adaptativos para algunos de ellos. Esta decisión viene aparejada fundamentalmente de la dificultad (valga la redundancia) de generar un óptimo nivel de desafío para el jugador.  
+Hay factores como las stats de los enemigos que nos dimos cuenta rápidamente que pueden desbalancear por completo el juego y deberían ser modificados una vez que el resto del diseño se asiente.
 Por ese motivo, elegimos utilizar los siguientes aspectos para manejar la dificultad:  
 
-* Cantidad de enemigos en el mapa
-* Tipo de enemigos a instanciar
-* Cantidad de items presentes en el mapa
+* Cantidad de enemigos en el mapa.
+* Tipo de enemigos a instanciar.
+* Cantidad de ítems presentes en el mapa.
+
+### Sistema Hamlet
+X
 
 ## Estrategias
 Describimos a continuación las distintas estrategias utilizadas para graduar la dificultad:  
 
 ### Cantidad de enemigos en el mapa  
-Esta estrategia consiste en determinar con un componente azaroso y un factor basado en la dificultad, la cantidad de enemigos de un tipo que van a instanciarse en el mapa. La lógica detras de esto es sencilla y sus resultados se ven rápidamente. Por pruebas que pudimos ir haciendo es considerablemente mas dificil terminar un nivel de forma satisfactoria cuantos mas enemigos haya.  
+Esta estrategia consiste en determinar con un componente azaroso y un factor basado en la dificultad, la cantidad de enemigos de un tipo que van a instanciarse en el mapa. La lógica detras de esto es sencilla y sus resultados se ven rápidamente. Por pruebas que pudimos ir haciendo es considerablemente mas difícil terminar un nivel de forma satisfactoria cuantos más enemigos haya.  
 
 ### Tipo de enemigos a instanciar  
-Como no todos los enemigos tienen las mismas caracteristicas, tenemos el caso de entidades mas fuertes y otras mas débiles. Cuanto mas débiles sean los enemigos del mapa, mas fácil será el juego y viceversa. Esta estrategia es implementada en conjunto con la estrategia anterior.
+Como no todos los enemigos tienen las mismas características, tenemos el caso de entidades mas fuertes y otras mas débiles. Cuanto más débiles sean los enemigos del mapa, más fácil será el juego y viceversa. Esta estrategia es implementada en conjunto con la estrategia anterior.
 
-### Cantidad de items presentes en el mapa
-Esta estrategia es análoga pero contraria a la estrategia de _Cantidad de enemigos en el mapa_ ya que como tenemos items que **benefician** al jugador, cuantos mas haya en el mapa, más facil será atravesarlo. En resumen, la estrategia es similar pero invirtiendo el efecto de las cantidades. 
+### Cantidad de ítems presentes en el mapa
+Esta estrategia es análoga pero contraria a la estrategia de _Cantidad de enemigos en el mapa_ ya que como tenemos items que **benefician** al jugador, cuantos mas haya en el mapa, más fácil será atravesarlo. En resumen, la estrategia es similar pero invirtiendo el efecto de las cantidades. 
 
 ## Elección de la dificultad
-El jugador puede seleccionar el nivel de dificultad inicial desde el menu de opciones, sin embargo dependerá de su rendimiento si el juego le propondrá bajarlo o subirlo.  
-Para lograr esto, simplemente se verifica la finalizacion de los 10 niveles presentes en el juego. Cuando se termina el juego en un nivel distinto al nivel de dificultad máximo, el juego automáticamente invitará una nueva partida subiendo en 1 el valor de la dificultad.  
-En caso de perder, el juego sugerirá bajar el nivel del desafio hasta lograr una mayor masterizacion de los controles y _gameplay_.
+El jugador puede seleccionar el nivel de dificultad inicial desde el menú de opciones, sin embargo dependerá de su rendimiento si el juego le propondrá bajarlo o subirlo.  
+Para lograr esto, simplemente se verifica la finalización de los 10 niveles presentes en el juego. Cuando se termina el juego en un nivel distinto al nivel de dificultad máximo, el juego automáticamente invitará una nueva partida subiendo en 1 el valor de la dificultad.  
+En caso de perder, el juego sugerirá bajar el nivel del desafío hasta lograr una mayor masterización de los controles y _gameplay_.
 
 ---
 
