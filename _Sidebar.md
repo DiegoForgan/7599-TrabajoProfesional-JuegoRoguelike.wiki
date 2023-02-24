@@ -24,8 +24,8 @@
 * [Integración con FIUBA CloudSync][dst-ui-clu]
 ### Generación Procedural de Contenido (PCG)
 * [Simple Random Walk][dst-pcg-srw]
-* [Corridor First][dst-pcg-cof]
 * [Room First][dst-pcg-rmf]
+* [Corridor First][dst-pcg-cof]
 * [Placement de elementos][dst-pcg-ele]
 ### Dificultad Adaptativa (DDA)
 * [Implementación][dst-dda]
