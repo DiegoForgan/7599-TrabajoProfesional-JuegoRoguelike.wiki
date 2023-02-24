@@ -18,14 +18,15 @@ Algunos puntos sensibles en el sentido previamente explicado son:
 
 * Cantidad de enemigos en el mapa.
 * Tipo de enemigos a instanciar.
-* Stats de los enemigos (cuanto daño hacen, su velocidad, su cadencia de ataque, etc.).
+* _Stats_ de los enemigos (cuanto daño hacen, su velocidad, su cadencia de ataque, etc.).
 * Tamaño de los niveles.
 * Cantidad de ítems presentes en el mapa.
 * Beneficio otorgado por los ítems (cuanto curan, cuánta mana otorga, etc.).
 
 ## Puntos Considerados
 Si bien todos los puntos anteriormente descritos influyen directamente en la dificultad y la experiencia de juego, se tomó la decisión de implementar sistemas adaptativos para algunos de ellos. Esta decisión viene aparejada fundamentalmente de la dificultad (valga la redundancia) de generar un óptimo nivel de desafío para el jugador.  
-Hay factores como las stats de los enemigos que nos dimos cuenta rápidamente que pueden desbalancear por completo el juego y deberían ser modificados una vez que el resto del diseño se asiente.
+Hay factores como las _stats_ de los enemigos que nos dimos cuenta rápidamente que pueden desbalancear por completo el juego y deberían ser modificados una vez que el resto del diseño se asiente.
+
 Por ese motivo, elegimos utilizar los siguientes aspectos para manejar la dificultad:  
 
 * Cantidad de enemigos en el mapa.
@@ -33,13 +34,16 @@ Por ese motivo, elegimos utilizar los siguientes aspectos para manejar la dificu
 * Cantidad de ítems presentes en el mapa.
 
 ### Sistema Hamlet
-Para lograr el cometido de variar la dificultad, hemos utilizado una interpretación propia del **Sistema Hamlet**<sup>2</sup>.
+Para lograr el cometido de variar la dificultad, hemos utilizado una interpretación propia y muy simple del **Sistema Hamlet**<sup>2</sup>, utilizado en el motor del conocido juego HalfLife. Esencialmente, lo que se hace en nuestro caso es estudiar la "oferta y demanda" de ítems y enemigos y ajustarlos acordemente.
+ 
 
 <p align="center">
   <img width="512" src="https://raw.githubusercontent.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/develop/Docs/dda.game.states.png" alt="Autómata celular"/>
   <br />
   <i>Figura 2</i> - Diagrama de estados del jugador durante el <i>gameplay</i><sup>3</sup>
 </p>
+
+Este tipo de sistemas es muy difícil de _tunear
 
 ## Estrategias
 Describimos a continuación las distintas estrategias utilizadas para graduar la dificultad:  
