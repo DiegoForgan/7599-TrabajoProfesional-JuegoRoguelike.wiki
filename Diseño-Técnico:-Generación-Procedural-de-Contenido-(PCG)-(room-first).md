@@ -4,7 +4,7 @@ Esta sección explica el funcionamiento, implementación y _tradeoffs_ asociados
 ## Funcionamiento / Descripción
 Este algoritmo, como su nombre lo indica _Room First_ ("Habitaciones Primero") va a comenzar la creación del nivel por las habitaciones en lugar de los pasillos (recordemos que _Corridor First_ adopta la estrategia contraria).
 
-Para lograr su cometido, este algoritmo implementa una técnica que se llama _Binary Space Partitioning_<sup>1</sup> _(BSP)_ o en español ("Partición Binaria del Espacio").
+Para lograr su cometido, este algoritmo implementa una técnica que se llama **Binary Space Partitioning (BSP)<sup>1</sup>** o en español ("Partición Binaria del Espacio").
 
 Su funcionamiento es el que sigue:
 
