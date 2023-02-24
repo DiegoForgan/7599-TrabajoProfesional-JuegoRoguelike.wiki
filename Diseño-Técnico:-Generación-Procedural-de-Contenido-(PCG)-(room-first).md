@@ -21,7 +21,7 @@ Su funcionamiento es el que sigue:
 11. Se termina colocando las paredes.
 
 <p align="center">
-  <img width="256" src="https://raw.githubusercontent.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/develop/Docs/bsp.png" alt="Generación de dungeon por BSP"/>
+  <img width="512" src="https://raw.githubusercontent.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/develop/Docs/bsp.png" alt="Generación de dungeon por BSP"/>
   <br />
   <i>Figura 1</i> - Generación de _dungeon_ por BSP<sup>3</sup>
 </p>
