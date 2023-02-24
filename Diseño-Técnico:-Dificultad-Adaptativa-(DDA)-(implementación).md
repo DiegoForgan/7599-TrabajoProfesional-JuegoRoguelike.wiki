@@ -4,9 +4,9 @@ La dificultad de un juego es un factor fundamental del mismo. Esto es asi ya que
 Por ese motivo, nuestro acercamiento fue pensar a la dificultad como un concepto que se pueda adaptar a las necesidades de desafio de cada persona y en esta sección se plasman las evidencias de ello.
 
 <p align="center">
-  <img width="256" src="https://raw.githubusercontent.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/develop/Docs/dda.flow.channel.png" alt="Autómata celular"/>
+  <img width="512" src="https://raw.githubusercontent.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/develop/Docs/dda.flow.channel.png" alt="Autómata celular"/>
   <br />
-  <i>Figura 1</i> - Concepto de flujo de dificultad<sup>3</sup>
+  <i>Figura 1</i> - Concepto de flujo de dificultad<sup>1</sup>
 </p>
 
 Podemos decir que existe un "flujo" entre estos dos estados, en los que el juego debe intentar permanecer, en términos de dificultad.
@@ -50,4 +50,5 @@ En caso de perder, el juego sugerirá bajar el nivel del desafio hasta lograr un
 
 ---
 
-<sup>1</sup> Zohaib, Mohammad. <ins>Dynamic Difficulty Adjustment (DDA) in Computer Games: A Review</ins>. Hindawi. Advances in Human-Computer Interaction. Volume 2018, Article ID 5681652. Sección 3, página 6.
+<sup>1</sup> Zohaib, Mohammad. <ins>Dynamic Difficulty Adjustment (DDA) in Computer Games: A Review</ins>. Hindawi. Advances in Human-Computer Interaction. Volume 2018, Article ID 5681652. Sección 1, página 2.
+<sup>2</sup> Zohaib, Mohammad. <ins>Dynamic Difficulty Adjustment (DDA) in Computer Games: A Review</ins>. Hindawi. Advances in Human-Computer Interaction. Volume 2018, Article ID 5681652. Sección 3, página 6.
