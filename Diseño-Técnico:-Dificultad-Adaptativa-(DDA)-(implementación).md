@@ -11,8 +11,16 @@ Algunos puntos sensibles en el sentido previamente explicado son:
 * Stats de los enemigos (cuanto daño hacen, su velocidad, su cadendia de ataque, etc.)
 * Tamaño de los niveles
 * Cantidad de items presentes en el mapa
-* Beneficio otorgado por los items (cuanto curan, cuanta mana otorga, etc.)
+* Beneficio otorgado por los items (cuanto curan, cuanta mana otorga, etc.)  
 
+## Puntos Considerados
+Si bien todos los puntos anteriormente descritos influyen directamente en la dificultad y la experiencia de juego, se tomó la decision de implementar sistemas adaptativos para algunos de ellos. Esta decision viene aparejada fundamentalmente de la dificultad (valga la redundancia) de generar un óptimo nivel de desafio para el jugador.  
+Hay factores como las stats de los enemigos que nos dimos cuenta rápidamente que pueden desbalancear por completo el juego y deberian ser modificados una vez que el resto del diseño se asiente.
+Por ese motivo, elegimos utilizar los siguientes aspectos para manejar la dificultad:  
+
+* Cantidad de enemigos en el mapa
+* Tipo de enemigos a instanciar
+* Cantidad de items presentes en el mapa
 ---
 
 <sup>1</sup> Zohaib, Mohammad. <ins>Dynamic Difficulty Adjustment (DDA) in Computer Games: A Review</ins>. Hindawi. Advances in Human-Computer Interaction. Volume 2018, Article ID 5681652. Sección 3, página 6.
