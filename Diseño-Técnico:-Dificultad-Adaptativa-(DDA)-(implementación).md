@@ -1,6 +1,15 @@
 ## Introducción
 La dificultad de un juego es un factor fundamental del mismo. Esto es asi ya que puede frustrar o aburrir al jugador de turno si ésta no se encuentra calibrada y escalando de forma correcta y progresiva.
+
 Por ese motivo, nuestro acercamiento fue pensar a la dificultad como un concepto que se pueda adaptar a las necesidades de desafio de cada persona y en esta sección se plasman las evidencias de ello.
+
+<p align="center">
+  <img width="256" src="https://raw.githubusercontent.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/develop/Docs/dda.flow.channel.png" alt="Autómata celular"/>
+  <br />
+  <i>Figura 1</i> - Concepto de flujo de dificultad<sup>3</sup>
+</p>
+
+Podemos decir que existe un "flujo" entre estos dos estados, en los que el juego debe intentar permanecer, en términos de dificultad.
 
 ## Puntos Sensibles
 En _Escape From Nodnol_ tenemos algunos puntos fundamentales que podemos manipular para aumentar o disminuir la dificultad asociada al juego. Fueron estos puntos los que tuvimos que tomar en cuenta a la hora de implmementar mecánicas para hacer mas fácil o dificil el recorrido por los niveles.  
