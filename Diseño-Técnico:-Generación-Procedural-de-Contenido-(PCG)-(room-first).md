@@ -23,22 +23,19 @@ Su funcionamiento es el que sigue:
 <p align="center">
   <img width="512" src="https://raw.githubusercontent.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/develop/Docs/bsp.png" alt="Generación de dungeon por BSP"/>
   <br />
-  <i>Figura 1</i> - Generación de _dungeon_ por BSP<sup>3</sup>
+  <i>Figura 1</i> - Generación de <i>dungeon</i> por BSP<sup>3</sup>
 </p>
 
 ## Pros y Contras del Algoritmo
 ### Pros
 A continuación listaremos aquellos aspectos que nos resultan positivos de usar este algoritmo:  
 
-* Al igual que con _Room First_, tenemos _dungeons_ que favorecen la exploración y el posicionamiento de varios enemigos e items.
-* 
-* 
+* Al igual que con _Room First_, tenemos _dungeons_ que favorecen la exploración y el posicionamiento de varios enemigos e ítems.
 
 ### Contras
 Aquí listaremos aquellos aspectos negativos que encontramos al utilizar el algoritmo:
 
-* Debido a como se configura el algritmo de BSP, todos los mapas serán creados en el primer cuadrante del espacio de trabajo que tenemos en la escena de _Unity_. Esta estrategia de creación es la unica que hace esto.
-* 
+* Debido a cómo se configura el algoritmo de BSP, todos los mapas serán creados en el primer cuadrante del espacio de trabajo que tenemos en la escena de _Unity_. Esta estrategia de creación es la única que hace esto.
 
 ## Implementación
 A continuación se exponen los aspectos más relevantes de la implementación realizada.
