@@ -21,6 +21,22 @@ Por ese motivo, elegimos utilizar los siguientes aspectos para manejar la dificu
 * Cantidad de enemigos en el mapa
 * Tipo de enemigos a instanciar
 * Cantidad de items presentes en el mapa
+
+## Estrategias
+Describimos a continuación las distintas estrategias utilizadas para graduar la dificultad:  
+
+### Cantidad de enemigos en el mapa  
+Esta estrategia consiste en determinar con un componente azaroso y un factor basado en la dificultad, la cantidad de enemigos de un tipo que van a instanciarse en el mapa. La lógica detras de esto es sencilla y sus resultados se ven rápidamente. Por pruebas que pudimos ir haciendo es considerablemente mas dificil terminar un nivel de forma satisfactoria cuantos mas enemigos haya.  
+
+### Tipo de enemigos a instanciar  
+Como no todos los enemigos tienen las mismas caracteristicas, tenemos el caso de entidades mas fuertes y otras mas débiles. Cuanto mas débiles sean los enemigos del mapa, mas fácil será el juego y viceversa. Esta estrategia es implementada en conjunto con la estrategia anterior.
+
+### Cantidad de items presentes en el mapa
+Esta estrategia es análoga pero contraria a la estrategia de _Cantidad de enemigos en el mapa_ ya que como tenemos items que **benefician** al jugador, cuantos mas haya en el mapa, más facil será atravesarlo. En resumen, la estrategia es similar pero invirtiendo el efecto de las cantidades. 
+
+
+## Implementaciones
+
 ---
 
 <sup>1</sup> Zohaib, Mohammad. <ins>Dynamic Difficulty Adjustment (DDA) in Computer Games: A Review</ins>. Hindawi. Advances in Human-Computer Interaction. Volume 2018, Article ID 5681652. Sección 3, página 6.
