@@ -23,7 +23,7 @@ Su funcionamiento es el que sigue:
 <p align="center">
   <img width="512" src="https://raw.githubusercontent.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/develop/Docs/bsp.png" alt="Generación de dungeon por BSP"/>
   <br />
-  <i>Figura 1</i> - Generación de <i>dungeon</i> por BSP<sup>3</sup>
+  <i>Figura 1</i> - Generación de <i>dungeon</i> por BSP<sup>1</sup>
 </p>
 
 ## Pros y Contras del Algoritmo
