@@ -35,6 +35,12 @@ Por ese motivo, elegimos utilizar los siguientes aspectos para manejar la dificu
 ### Sistema Hamlet
 X
 
+<p align="center">
+  <img width="400" src="https://raw.githubusercontent.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/develop/Docs/dda.game.states.png" alt="Autómata celular"/>
+  <br />
+  <i>Figura 1</i> - Diagrama de estados del jugador durante el _gameplay_<sup>3</sup>
+</p>
+
 ## Estrategias
 Describimos a continuación las distintas estrategias utilizadas para graduar la dificultad:  
 
@@ -55,4 +61,4 @@ En caso de perder, el juego sugerirá bajar el nivel del desafío hasta lograr u
 ---
 
 <sup>1</sup> Zohaib, Mohammad. <ins>Dynamic Difficulty Adjustment (DDA) in Computer Games: A Review</ins>. Hindawi. Advances in Human-Computer Interaction. Volume 2018, Article ID 5681652. Sección 1, página 2.
-<sup>2</sup> Zohaib, Mohammad. <ins>Dynamic Difficulty Adjustment (DDA) in Computer Games: A Review</ins>. Hindawi. Advances in Human-Computer Interaction. Volume 2018, Article ID 5681652. Sección 3, página 6.
+<sup>2,3</sup> Zohaib, Mohammad. <ins>Dynamic Difficulty Adjustment (DDA) in Computer Games: A Review</ins>. Hindawi. Advances in Human-Computer Interaction. Volume 2018, Article ID 5681652. Sección 3, página 6.
