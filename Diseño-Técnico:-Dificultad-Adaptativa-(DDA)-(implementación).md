@@ -34,7 +34,7 @@ Por ese motivo, elegimos utilizar los siguientes aspectos para manejar la dificu
 * Cantidad de ítems presentes en el mapa.
 
 ### Sistema Hamlet
-Para lograr el cometido de variar la dificultad, hemos utilizado una interpretación propia y muy simple del **Sistema Hamlet**<sup>2</sup>, utilizado en el motor del conocido juego HalfLife. Esencialmente, lo que se hace en nuestro caso es parametrizar la "oferta" de ítems y enemigos al nivel de dificultad seleccionado (aunque se cuenta con una cuota de aleatoriedad), ajustándoos si el jugador pierde, o aumentándola si logra vencer un nivel dado.
+Para lograr el cometido de variar la dificultad, hemos utilizado una interpretación propia y muy simple del **Sistema Hamlet**<sup>2</sup>, utilizado en el motor del conocido juego HalfLife. Esencialmente, lo que se hace en nuestro caso es parametrizar la "oferta" de ítems y enemigos al nivel de dificultad seleccionado (aunque se cuenta con una cuota de aleatoriedad), ajustándolos si el jugador pierde, o aumentándola si logra vencer un nivel dado.
 
 Desde el punto de vista del jugador, cada nivel del juego se puede representar con la siguiente máquina de estados, siendo el objeto a encontrar la llave. Podría interpretarse a su vez la puerta como un obstáculo, o bien decir que este componente del ejemplo no está presente en nuestro juego.
 
