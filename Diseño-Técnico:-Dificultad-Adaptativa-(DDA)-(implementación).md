@@ -34,8 +34,10 @@ Como no todos los enemigos tienen las mismas caracteristicas, tenemos el caso de
 ### Cantidad de items presentes en el mapa
 Esta estrategia es análoga pero contraria a la estrategia de _Cantidad de enemigos en el mapa_ ya que como tenemos items que **benefician** al jugador, cuantos mas haya en el mapa, más facil será atravesarlo. En resumen, la estrategia es similar pero invirtiendo el efecto de las cantidades. 
 
-
-## Implementaciones
+## Elección de la dificultad
+El jugador puede seleccionar el nivel de dificultad inicial desde el menu de opciones, sin embargo dependerá de su rendimiento si el juego le propondrá bajarlo o subirlo.  
+Para lograr esto, simplemente se verifica la finalizacion de los 10 niveles presentes en el juego. Cuando se termina el juego en un nivel distinto al nivel de dificultad máximo, el juego automáticamente invitará una nueva partida subiendo en 1 el valor de la dificultad.  
+En caso de perder, el juego sugerirá bajar el nivel del desafio hasta lograr una mayor masterizacion de los controles y _gameplay_.
 
 ---
 
