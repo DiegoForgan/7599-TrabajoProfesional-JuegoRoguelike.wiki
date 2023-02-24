@@ -1,4 +1,8 @@
-X
+## Introducción
+La dificultad de un juego es un factor fundamental del mismo. Esto es asi ya que puede frustrar o aburrir al jugador de turno si ésta no se encuentra calibrada y escalando de forma correcta y progresiva.
+Por ese motivo, nuestro acercamiento fue pensar a la dificultad como un concepto que se pueda adaptar a las necesidades de desafio de cada persona y en esta sección se plasman las evidencias de ello.
+
+
 
 ---
 
