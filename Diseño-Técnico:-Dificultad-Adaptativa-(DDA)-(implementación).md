@@ -44,6 +44,8 @@ Desde el punto de vista del jugador, cada nivel del juego se puede representar c
   <i>Figura 2</i> - Diagrama de estados del jugador durante el <i>gameplay</i><sup>3</sup>
 </p>
 
+En versiones más avanzadas de este tipo de implementaciones, el juego puede alterar la "oferta" en tiempo real, en base al estado actual y los parámetros han sido configurados para ser monitoreados. 
+
 Este tipo de sistemas es muy difícil de _tunear_, como ya hemos mencionado en otras secciones, y se requeriría de un largo proceso iterativo con jugadores experimentados para lograrlo, sobre todo al aumentar la cantidad de parámetros a modificar y monitorear.
 
 ## Estrategias
