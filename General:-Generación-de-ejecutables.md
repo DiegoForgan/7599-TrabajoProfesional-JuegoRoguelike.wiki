@@ -26,7 +26,7 @@ Cumplidos estos pasos, el sistema generará el ejecutable, una carpeta para los 
 
 ## Ejecución
 
-Para ejecutar el juego simplemente se debe hacer doble click en el ejecutable. No existe un requerimiento fuerte de Hardware para correrlo, tomamos los oficiales de **Unity Player** para su versión _desktop_:
+Para ejecutar el juego simplemente se debe hacer doble click en el ejecutable. No existe un requerimiento fuerte de Hardware para correrlo, tomamos los oficiales de **Unity Player** para su versión _desktop_. Los binarios de la versión _preview_ pueden descargarse del [release](https://github.com/DiegoForgan/7599-TrabajoProfesional-JuegoRoguelike/releases/tag/v0.9.1a) correspondiente en GitHub.
 
 System [requirements](https://docs.unity3d.com/Manual/system-requirements.html#desktop):
 
