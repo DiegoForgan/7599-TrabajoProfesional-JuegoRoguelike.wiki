@@ -26,4 +26,15 @@ Cumplidos estos pasos, el sistema generará el ejecutable, una carpeta para los 
 
 ## Ejecución
 
-Para ejecutar el juego simplemente se debe hacer doble click en el ejecutable. No existe un requerimiento fuerte de Hardware para correrlo.
+Para ejecutar el juego simplemente se debe hacer doble click en el ejecutable. No existe un requerimiento fuerte de Hardware para correrlo, tomamos los oficiales de **Unity Player** para su versión _desktop_:
+
+System [requirements](https://docs.unity3d.com/Manual/system-requirements.html#desktop):
+
+| | _Windows_ | _macOS_ | _Linux_ |
+| -- | -- | -- | -- |
+| **Operating system** | Windows 7 (SP1+), Windows 10 and Windows 11 | High Sierra 10.13+ | Ubuntu 20.04, Ubuntu 18.04, and CentOS 7 |
+| **CPU** | x86, x64 architecture with SSE2 instruction set support | Apple Silicon, x64 architecture with SSE2 | x64 architecture with SSE2 instruction set support |
+| **Graphics** | DX10, DX11, DX12 capable | Metal capable Intel and AMD GPUs | OpenGL 3.2+, Vulkan capable |
+
+For all operating systems, the Unity Player is supported on workstations, laptop or tablet form factors, running without emulation, container or compatibility layer.
+
